@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KeralaPulse — Rainfall, IMD Alerts &amp; AQI Tracker</title>
+  <meta name="description" content="Real-time rainfall, IMD severity bands, and air quality (US AQI / PM2.5) across Kerala districts and major Indian cities." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div>
+        <h1>KeralaPulse</h1>
+        <p class="subtitle">Local-first rainfall, IMD advisories &amp; air quality across Kerala and India</p>
+      </div>
+      <div class="controls">
+        <div class="zone-tabs" role="tablist" aria-label="Filter stations">
+          <button class="tab active" data-zone="all" type="button">All (12)</button>
+          <button class="tab" data-zone="kerala" type="button">Kerala (8)</button>
+          <button class="tab" data-zone="india" type="button">Major Hubs (4)</button>
+        </div>
+        <button id="refreshBtn" class="btn-refresh" type="button">Refresh Live</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="status-strip" aria-live="polite">
+      <span id="statusText">Loading latest station snapshot...</span>
+      <span id="sourceBadge" class="badge badge-neutral">Snapshot</span>
+    </section>
+
+    <section id="alertsPanel" class="alerts-panel hidden" aria-label="Active Advisories">
+      <div class="panel-head">
+        <h2>Active Advisories</h2>
+        <span id="alertCount" class="muted"></span>
+      </div>
+      <div id="alertsList" class="alerts-list"></div>
+    </section>
+
+    <section id="detailPanel" class="detail-panel hidden" aria-label="Selected Station Detail"></section>
+
+    <section id="stationGrid" class="station-grid" aria-label="Monitoring Stations"></section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>
+      Data from <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>.
+      Rainfall bands follow IMD 24-hour thresholds.
+      Built by <a href="https://arjunsukumini.github.io/" target="_blank" rel="noopener noreferrer">Arjun S M</a> ·
+      <a href="https://github.com/arjunsukumini/keralapulse" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+    </p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
