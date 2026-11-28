@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Local-first weather, IMD rainfall alert, and AQI tracker for Kerala and Indian cities."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = { text = "All Rights Reserved" }
 authors = [{ name = "Arjun S M" }]
 keywords = ["kerala", "india", "weather", "aqi", "monsoon", "sqlite", "cli"]
 dependencies = []

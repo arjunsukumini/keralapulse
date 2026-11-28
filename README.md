@@ -2,7 +2,7 @@
 
 [![Tests](https://github.com/arjunsukumini/keralapulse/actions/workflows/tests.yml/badge.svg)](https://github.com/arjunsukumini/keralapulse/actions/workflows/tests.yml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-lightgrey.svg)](LICENSE)
 
 **Local-first rainfall, IMD severity alert, and air-quality (AQI) tracker for Kerala and major Indian cities.**
 
@@ -75,6 +75,6 @@ python -m unittest discover -s tests -v
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+All Rights Reserved — see [LICENSE](LICENSE). Built for viewing and personal use; copying, redistribution, or re-publishing as your own is not permitted.
 
 Built by [Arjun S M](https://arjunsukumini.github.io/) ([@arjunsukumini](https://github.com/arjunsukumini)).
