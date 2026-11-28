@@ -1,39 +1,15 @@
 {
-  "generated_at": "2026-11-28T21:08:31+05:30",
+  "generated_at": "2026-11-29T00:09:45+05:30",
   "station_count": 12,
-  "alert_count": 5,
+  "alert_count": 2,
   "alerts": [
-    {
-      "station_code": "CLT",
-      "station_name": "Kozhikode",
-      "category": "aqi",
-      "level": "yellow",
-      "title": "Air Quality: Sensitive Groups",
-      "detail": "US AQI 112; reduce prolonged outdoor exertion."
-    },
-    {
-      "station_code": "COK",
-      "station_name": "Kochi",
-      "category": "aqi",
-      "level": "yellow",
-      "title": "Air Quality: Sensitive Groups",
-      "detail": "US AQI 105; reduce prolonged outdoor exertion."
-    },
-    {
-      "station_code": "ALP",
-      "station_name": "Alappuzha",
-      "category": "aqi",
-      "level": "yellow",
-      "title": "Air Quality: Sensitive Groups",
-      "detail": "US AQI 108; reduce prolonged outdoor exertion."
-    },
     {
       "station_code": "BOM",
       "station_name": "Mumbai",
       "category": "aqi",
-      "level": "red",
-      "title": "Air Quality: Very Unhealthy",
-      "detail": "US AQI 204; reduce prolonged outdoor exertion."
+      "level": "orange",
+      "title": "Air Quality: Unhealthy",
+      "detail": "US AQI 156; reduce prolonged outdoor exertion."
     },
     {
       "station_code": "DEL",
@@ -41,7 +17,7 @@
       "category": "aqi",
       "level": "red",
       "title": "Air Quality: Very Unhealthy",
-      "detail": "US AQI 255; reduce prolonged outdoor exertion."
+      "detail": "US AQI 257; reduce prolonged outdoor exertion."
     }
   ],
   "stations": [
@@ -52,51 +28,29 @@
       "zone": "kerala",
       "latitude": 11.2588,
       "longitude": 75.7804,
-      "observed_at": "2026-11-28T21:00+05:30",
+      "observed_at": "2026-11-29T00:00+05:30",
       "source": "open-meteo",
-      "temp_c": 26.2,
-      "apparent_temp_c": 32.7,
-      "humidity_pct": 94,
-      "wind_kmh": 2.3,
-      "wind_gust_kmh": 8.6,
+      "temp_c": 25.2,
+      "apparent_temp_c": 29.7,
+      "humidity_pct": 90,
+      "wind_kmh": 8.1,
+      "wind_gust_kmh": 19.1,
       "rain_now_mm": 0.0,
-      "rain_24h_mm": 0.2,
-      "uv_index": 7.3,
-      "weather_code": 1,
-      "us_aqi": 112.0,
-      "eu_aqi": 63.0,
-      "pm2_5": 12.4,
-      "pm10": 14.3,
-      "no2": 2.9,
-      "ozone": 125.0,
+      "rain_24h_mm": 0.5,
+      "uv_index": 7.0,
+      "weather_code": 3,
+      "us_aqi": 93.0,
+      "eu_aqi": 57.0,
+      "pm2_5": 12.0,
+      "pm10": 12.2,
+      "no2": 3.6,
+      "ozone": 117.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
-      "aqi_band": "Sensitive Groups",
-      "aqi_level": "yellow",
-      "alerts": [
-        {
-          "category": "aqi",
-          "level": "yellow",
-          "title": "Air Quality: Sensitive Groups",
-          "detail": "US AQI 112; reduce prolonged outdoor exertion."
-        }
-      ],
+      "aqi_band": "Moderate",
+      "aqi_level": "watch",
+      "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2026-11-28T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 83
-        },
-        {
-          "time_iso": "2026-11-28T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 64
-        },
-        {
-          "time_iso": "2026-11-28T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 49
-        },
         {
           "time_iso": "2026-11-29T00:00",
           "rain_mm": 0.0,
@@ -201,6 +155,21 @@
           "time_iso": "2026-11-29T20:00",
           "rain_mm": 0.0,
           "precip_prob": 18
+        },
+        {
+          "time_iso": "2026-11-29T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 11
+        },
+        {
+          "time_iso": "2026-11-29T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 7
+        },
+        {
+          "time_iso": "2026-11-29T23:00",
+          "rain_mm": 0.3,
+          "precip_prob": 4
         }
       ]
     },
@@ -211,51 +180,29 @@
       "zone": "kerala",
       "latitude": 9.9312,
       "longitude": 76.2673,
-      "observed_at": "2026-11-28T21:00+05:30",
+      "observed_at": "2026-11-29T00:00+05:30",
       "source": "open-meteo",
-      "temp_c": 25.9,
-      "apparent_temp_c": 32.0,
-      "humidity_pct": 95,
-      "wind_kmh": 4.1,
+      "temp_c": 25.1,
+      "apparent_temp_c": 30.5,
+      "humidity_pct": 96,
+      "wind_kmh": 6.5,
       "wind_gust_kmh": 16.6,
       "rain_now_mm": 0.0,
-      "rain_24h_mm": 7.7,
-      "uv_index": 7.6,
+      "rain_24h_mm": 8.4,
+      "uv_index": 7.5,
       "weather_code": 3,
-      "us_aqi": 105.0,
-      "eu_aqi": 39.0,
-      "pm2_5": 14.6,
-      "pm10": 14.7,
-      "no2": 16.4,
-      "ozone": 83.0,
+      "us_aqi": 64.0,
+      "eu_aqi": 24.0,
+      "pm2_5": 6.3,
+      "pm10": 6.4,
+      "no2": 13.1,
+      "ozone": 66.0,
       "rain_band": "Light Rain",
       "rain_level": "none",
-      "aqi_band": "Sensitive Groups",
-      "aqi_level": "yellow",
-      "alerts": [
-        {
-          "category": "aqi",
-          "level": "yellow",
-          "title": "Air Quality: Sensitive Groups",
-          "detail": "US AQI 105; reduce prolonged outdoor exertion."
-        }
-      ],
+      "aqi_band": "Moderate",
+      "aqi_level": "watch",
+      "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2026-11-28T21:00",
-          "rain_mm": 0.1,
-          "precip_prob": 83
-        },
-        {
-          "time_iso": "2026-11-28T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 82
-        },
-        {
-          "time_iso": "2026-11-28T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 75
-        },
         {
           "time_iso": "2026-11-29T00:00",
           "rain_mm": 0.0,
@@ -360,6 +307,21 @@
           "time_iso": "2026-11-29T20:00",
           "rain_mm": 4.8,
           "precip_prob": 33
+        },
+        {
+          "time_iso": "2026-11-29T21:00",
+          "rain_mm": 0.8,
+          "precip_prob": 35
+        },
+        {
+          "time_iso": "2026-11-29T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 36
+        },
+        {
+          "time_iso": "2026-11-29T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 33
         }
       ]
     },
@@ -370,44 +332,29 @@
       "zone": "kerala",
       "latitude": 8.5241,
       "longitude": 76.9366,
-      "observed_at": "2026-11-28T21:00+05:30",
+      "observed_at": "2026-11-29T00:00+05:30",
       "source": "open-meteo",
-      "temp_c": 26.5,
-      "apparent_temp_c": 31.3,
-      "humidity_pct": 89,
-      "wind_kmh": 10.7,
-      "wind_gust_kmh": 19.4,
+      "temp_c": 25.7,
+      "apparent_temp_c": 30.4,
+      "humidity_pct": 87,
+      "wind_kmh": 6.3,
+      "wind_gust_kmh": 11.9,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.3,
       "uv_index": 7.8,
-      "weather_code": 3,
-      "us_aqi": 66.0,
-      "eu_aqi": 34.0,
-      "pm2_5": 8.6,
-      "pm10": 9.6,
-      "no2": 6.3,
-      "ozone": 88.0,
+      "weather_code": 1,
+      "us_aqi": 47.0,
+      "eu_aqi": 27.0,
+      "pm2_5": 8.5,
+      "pm10": 8.9,
+      "no2": 7.5,
+      "ozone": 73.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
-      "aqi_band": "Moderate",
-      "aqi_level": "watch",
+      "aqi_band": "Good",
+      "aqi_level": "none",
       "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2026-11-28T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 3
-        },
-        {
-          "time_iso": "2026-11-28T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 2
-        },
-        {
-          "time_iso": "2026-11-28T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 2
-        },
         {
           "time_iso": "2026-11-29T00:00",
           "rain_mm": 0.0,
@@ -512,6 +459,21 @@
           "time_iso": "2026-11-29T20:00",
           "rain_mm": 0.0,
           "precip_prob": 6
+        },
+        {
+          "time_iso": "2026-11-29T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 1
+        },
+        {
+          "time_iso": "2026-11-29T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
         }
       ]
     },
@@ -522,44 +484,29 @@
       "zone": "kerala",
       "latitude": 10.5276,
       "longitude": 76.2144,
-      "observed_at": "2026-11-28T21:00+05:30",
+      "observed_at": "2026-11-29T00:00+05:30",
       "source": "open-meteo",
-      "temp_c": 25.0,
-      "apparent_temp_c": 30.5,
-      "humidity_pct": 95,
-      "wind_kmh": 4.1,
-      "wind_gust_kmh": 17.6,
+      "temp_c": 25.1,
+      "apparent_temp_c": 30.3,
+      "humidity_pct": 96,
+      "wind_kmh": 7.2,
+      "wind_gust_kmh": 13.0,
       "rain_now_mm": 0.0,
-      "rain_24h_mm": 0.1,
-      "uv_index": 7.5,
+      "rain_24h_mm": 0.0,
+      "uv_index": 6.7,
       "weather_code": 2,
-      "us_aqi": 71.0,
-      "eu_aqi": 41.0,
-      "pm2_5": 16.4,
-      "pm10": 16.5,
-      "no2": 13.1,
-      "ozone": 78.0,
+      "us_aqi": 65.0,
+      "eu_aqi": 31.0,
+      "pm2_5": 10.3,
+      "pm10": 10.4,
+      "no2": 15.6,
+      "ozone": 51.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Moderate",
       "aqi_level": "watch",
       "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2026-11-28T21:00",
-          "rain_mm": 0.1,
-          "precip_prob": 49
-        },
-        {
-          "time_iso": "2026-11-28T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 29
-        },
-        {
-          "time_iso": "2026-11-28T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 14
-        },
         {
           "time_iso": "2026-11-29T00:00",
           "rain_mm": 0.0,
@@ -664,6 +611,21 @@
           "time_iso": "2026-11-29T20:00",
           "rain_mm": 0.0,
           "precip_prob": 6
+        },
+        {
+          "time_iso": "2026-11-29T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 4
+        },
+        {
+          "time_iso": "2026-11-29T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 2
+        },
+        {
+          "time_iso": "2026-11-29T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
         }
       ]
     },
@@ -674,44 +636,29 @@
       "zone": "kerala",
       "latitude": 11.8745,
       "longitude": 75.3704,
-      "observed_at": "2026-11-28T21:00+05:30",
+      "observed_at": "2026-11-29T00:00+05:30",
       "source": "open-meteo",
-      "temp_c": 26.2,
-      "apparent_temp_c": 31.5,
-      "humidity_pct": 90,
-      "wind_kmh": 7.3,
-      "wind_gust_kmh": 13.3,
+      "temp_c": 26.3,
+      "apparent_temp_c": 31.3,
+      "humidity_pct": 87,
+      "wind_kmh": 6.9,
+      "wind_gust_kmh": 14.8,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 26.0,
       "uv_index": 7.3,
-      "weather_code": 3,
-      "us_aqi": 61.0,
-      "eu_aqi": 43.0,
-      "pm2_5": 20.0,
-      "pm10": 22.1,
-      "no2": 21.4,
-      "ozone": 61.0,
+      "weather_code": 2,
+      "us_aqi": 56.0,
+      "eu_aqi": 41.0,
+      "pm2_5": 16.9,
+      "pm10": 18.1,
+      "no2": 11.5,
+      "ozone": 73.0,
       "rain_band": "Moderate Rain",
       "rain_level": "watch",
       "aqi_band": "Moderate",
       "aqi_level": "watch",
       "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2026-11-28T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 9
-        },
-        {
-          "time_iso": "2026-11-28T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 6
-        },
-        {
-          "time_iso": "2026-11-28T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 8
-        },
         {
           "time_iso": "2026-11-29T00:00",
           "rain_mm": 0.0,
@@ -816,6 +763,21 @@
           "time_iso": "2026-11-29T20:00",
           "rain_mm": 0.0,
           "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 3
+        },
+        {
+          "time_iso": "2026-11-29T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 6
+        },
+        {
+          "time_iso": "2026-11-29T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 8
         }
       ]
     },
@@ -826,44 +788,29 @@
       "zone": "kerala",
       "latitude": 11.6103,
       "longitude": 76.0828,
-      "observed_at": "2026-11-28T21:00+05:30",
+      "observed_at": "2026-11-29T00:00+05:30",
       "source": "open-meteo",
-      "temp_c": 22.5,
-      "apparent_temp_c": 26.8,
-      "humidity_pct": 94,
-      "wind_kmh": 1.9,
-      "wind_gust_kmh": 8.3,
+      "temp_c": 21.4,
+      "apparent_temp_c": 25.7,
+      "humidity_pct": 99,
+      "wind_kmh": 1.2,
+      "wind_gust_kmh": 3.6,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.3,
-      "uv_index": 7.5,
-      "weather_code": 2,
-      "us_aqi": 62.0,
-      "eu_aqi": 36.0,
-      "pm2_5": 13.2,
-      "pm10": 13.3,
-      "no2": 18.9,
-      "ozone": 47.0,
+      "uv_index": 7.0,
+      "weather_code": 3,
+      "us_aqi": 61.0,
+      "eu_aqi": 42.0,
+      "pm2_5": 18.9,
+      "pm10": 19.1,
+      "no2": 20.2,
+      "ozone": 28.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Moderate",
       "aqi_level": "watch",
       "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2026-11-28T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 35
-        },
-        {
-          "time_iso": "2026-11-28T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 27
-        },
-        {
-          "time_iso": "2026-11-28T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 22
-        },
         {
           "time_iso": "2026-11-29T00:00",
           "rain_mm": 0.0,
@@ -968,6 +915,21 @@
           "time_iso": "2026-11-29T20:00",
           "rain_mm": 0.0,
           "precip_prob": 18
+        },
+        {
+          "time_iso": "2026-11-29T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 12
+        },
+        {
+          "time_iso": "2026-11-29T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 13
+        },
+        {
+          "time_iso": "2026-11-29T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 14
         }
       ]
     },
@@ -978,51 +940,29 @@
       "zone": "kerala",
       "latitude": 9.4981,
       "longitude": 76.3388,
-      "observed_at": "2026-11-28T21:00+05:30",
+      "observed_at": "2026-11-29T00:00+05:30",
       "source": "open-meteo",
-      "temp_c": 25.6,
-      "apparent_temp_c": 30.9,
-      "humidity_pct": 94,
-      "wind_kmh": 8.1,
-      "wind_gust_kmh": 28.1,
-      "rain_now_mm": 0.2,
-      "rain_24h_mm": 3.5,
+      "temp_c": 25.5,
+      "apparent_temp_c": 32.0,
+      "humidity_pct": 98,
+      "wind_kmh": 2.3,
+      "wind_gust_kmh": 7.6,
+      "rain_now_mm": 0.0,
+      "rain_24h_mm": 4.5,
       "uv_index": 7.7,
-      "weather_code": 53,
-      "us_aqi": 108.0,
-      "eu_aqi": 39.0,
-      "pm2_5": 14.1,
-      "pm10": 14.5,
-      "no2": 15.6,
-      "ozone": 98.0,
+      "weather_code": 2,
+      "us_aqi": 62.0,
+      "eu_aqi": 29.0,
+      "pm2_5": 9.7,
+      "pm10": 9.8,
+      "no2": 13.2,
+      "ozone": 78.0,
       "rain_band": "Light Rain",
       "rain_level": "none",
-      "aqi_band": "Sensitive Groups",
-      "aqi_level": "yellow",
-      "alerts": [
-        {
-          "category": "aqi",
-          "level": "yellow",
-          "title": "Air Quality: Sensitive Groups",
-          "detail": "US AQI 108; reduce prolonged outdoor exertion."
-        }
-      ],
+      "aqi_band": "Moderate",
+      "aqi_level": "watch",
+      "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2026-11-28T21:00",
-          "rain_mm": 0.8,
-          "precip_prob": 74
-        },
-        {
-          "time_iso": "2026-11-28T22:00",
-          "rain_mm": 0.1,
-          "precip_prob": 51
-        },
-        {
-          "time_iso": "2026-11-28T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 31
-        },
         {
           "time_iso": "2026-11-29T00:00",
           "rain_mm": 0.0,
@@ -1127,6 +1067,21 @@
           "time_iso": "2026-11-29T20:00",
           "rain_mm": 1.9,
           "precip_prob": 39
+        },
+        {
+          "time_iso": "2026-11-29T21:00",
+          "rain_mm": 1.5,
+          "precip_prob": 34
+        },
+        {
+          "time_iso": "2026-11-29T22:00",
+          "rain_mm": 0.3,
+          "precip_prob": 32
+        },
+        {
+          "time_iso": "2026-11-29T23:00",
+          "rain_mm": 0.1,
+          "precip_prob": 29
         }
       ]
     },
@@ -1137,44 +1092,29 @@
       "zone": "kerala",
       "latitude": 10.7867,
       "longitude": 76.6548,
-      "observed_at": "2026-11-28T21:00+05:30",
+      "observed_at": "2026-11-29T00:00+05:30",
       "source": "open-meteo",
-      "temp_c": 28.0,
-      "apparent_temp_c": 31.7,
-      "humidity_pct": 66,
-      "wind_kmh": 4.4,
-      "wind_gust_kmh": 13.3,
+      "temp_c": 26.2,
+      "apparent_temp_c": 28.6,
+      "humidity_pct": 75,
+      "wind_kmh": 14.7,
+      "wind_gust_kmh": 27.0,
       "rain_now_mm": 0.0,
-      "rain_24h_mm": 5.0,
-      "uv_index": 7.2,
+      "rain_24h_mm": 4.9,
+      "uv_index": 5.0,
       "weather_code": 2,
-      "us_aqi": 59.0,
-      "eu_aqi": 43.0,
-      "pm2_5": 20.5,
-      "pm10": 21.1,
-      "no2": 15.9,
-      "ozone": 77.0,
+      "us_aqi": 58.0,
+      "eu_aqi": 45.0,
+      "pm2_5": 23.2,
+      "pm10": 23.5,
+      "no2": 20.0,
+      "ozone": 53.0,
       "rain_band": "Light Rain",
       "rain_level": "none",
       "aqi_band": "Moderate",
       "aqi_level": "watch",
       "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2026-11-28T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 47
-        },
-        {
-          "time_iso": "2026-11-28T22:00",
-          "rain_mm": 0.1,
-          "precip_prob": 49
-        },
-        {
-          "time_iso": "2026-11-28T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 47
-        },
         {
           "time_iso": "2026-11-29T00:00",
           "rain_mm": 0.0,
@@ -1279,6 +1219,21 @@
           "time_iso": "2026-11-29T20:00",
           "rain_mm": 0.0,
           "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
         }
       ]
     },
@@ -1289,44 +1244,29 @@
       "zone": "india",
       "latitude": 12.9716,
       "longitude": 77.5946,
-      "observed_at": "2026-11-28T21:00+05:30",
+      "observed_at": "2026-11-29T00:00+05:30",
       "source": "open-meteo",
-      "temp_c": 22.0,
-      "apparent_temp_c": 23.0,
-      "humidity_pct": 79,
-      "wind_kmh": 13.2,
-      "wind_gust_kmh": 27.7,
+      "temp_c": 20.3,
+      "apparent_temp_c": 21.6,
+      "humidity_pct": 89,
+      "wind_kmh": 12.3,
+      "wind_gust_kmh": 32.8,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
-      "uv_index": 7.1,
-      "weather_code": 0,
-      "us_aqi": 59.0,
-      "eu_aqi": 46.0,
-      "pm2_5": 24.9,
-      "pm10": 25.8,
-      "no2": 18.7,
-      "ozone": 83.0,
+      "uv_index": 7.4,
+      "weather_code": 3,
+      "us_aqi": 62.0,
+      "eu_aqi": 43.0,
+      "pm2_5": 19.9,
+      "pm10": 20.3,
+      "no2": 8.7,
+      "ozone": 95.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Moderate",
       "aqi_level": "watch",
       "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2026-11-28T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 2
-        },
-        {
-          "time_iso": "2026-11-28T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 1
-        },
-        {
-          "time_iso": "2026-11-28T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2026-11-29T00:00",
           "rain_mm": 0.0,
@@ -1429,6 +1369,21 @@
         },
         {
           "time_iso": "2026-11-29T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T23:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -1441,44 +1396,29 @@
       "zone": "india",
       "latitude": 13.0827,
       "longitude": 80.2707,
-      "observed_at": "2026-11-28T21:00+05:30",
+      "observed_at": "2026-11-29T00:00+05:30",
       "source": "open-meteo",
-      "temp_c": 26.0,
-      "apparent_temp_c": 28.2,
+      "temp_c": 25.2,
+      "apparent_temp_c": 27.4,
       "humidity_pct": 73,
-      "wind_kmh": 13.4,
-      "wind_gust_kmh": 29.5,
+      "wind_kmh": 11.5,
+      "wind_gust_kmh": 24.1,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
-      "uv_index": 7.3,
-      "weather_code": 0,
-      "us_aqi": 90.0,
+      "uv_index": 6.8,
+      "weather_code": 2,
+      "us_aqi": 95.0,
       "eu_aqi": 54.0,
-      "pm2_5": 36.6,
-      "pm10": 44.1,
-      "no2": 4.9,
-      "ozone": 114.0,
+      "pm2_5": 40.2,
+      "pm10": 48.2,
+      "no2": 5.3,
+      "ozone": 109.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Moderate",
       "aqi_level": "watch",
       "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2026-11-28T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-11-28T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-11-28T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2026-11-29T00:00",
           "rain_mm": 0.0,
@@ -1581,6 +1521,21 @@
         },
         {
           "time_iso": "2026-11-29T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T23:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -1593,51 +1548,36 @@
       "zone": "india",
       "latitude": 19.076,
       "longitude": 72.8777,
-      "observed_at": "2026-11-28T21:00+05:30",
+      "observed_at": "2026-11-29T00:00+05:30",
       "source": "open-meteo",
-      "temp_c": 27.4,
-      "apparent_temp_c": 28.2,
-      "humidity_pct": 54,
-      "wind_kmh": 12.6,
-      "wind_gust_kmh": 29.2,
+      "temp_c": 25.9,
+      "apparent_temp_c": 26.7,
+      "humidity_pct": 51,
+      "wind_kmh": 5.3,
+      "wind_gust_kmh": 14.8,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
       "uv_index": 6.0,
       "weather_code": 0,
-      "us_aqi": 204.0,
-      "eu_aqi": 75.0,
-      "pm2_5": 52.3,
-      "pm10": 56.6,
-      "no2": 19.6,
-      "ozone": 149.0,
+      "us_aqi": 156.0,
+      "eu_aqi": 61.0,
+      "pm2_5": 51.5,
+      "pm10": 53.3,
+      "no2": 20.1,
+      "ozone": 121.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
-      "aqi_band": "Very Unhealthy",
-      "aqi_level": "red",
+      "aqi_band": "Unhealthy",
+      "aqi_level": "orange",
       "alerts": [
         {
           "category": "aqi",
-          "level": "red",
-          "title": "Air Quality: Very Unhealthy",
-          "detail": "US AQI 204; reduce prolonged outdoor exertion."
+          "level": "orange",
+          "title": "Air Quality: Unhealthy",
+          "detail": "US AQI 156; reduce prolonged outdoor exertion."
         }
       ],
       "hourly_rain": [
-        {
-          "time_iso": "2026-11-28T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-11-28T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-11-28T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2026-11-29T00:00",
           "rain_mm": 0.0,
@@ -1740,6 +1680,21 @@
         },
         {
           "time_iso": "2026-11-29T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T23:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -1752,23 +1707,23 @@
       "zone": "india",
       "latitude": 28.6139,
       "longitude": 77.209,
-      "observed_at": "2026-11-28T21:00+05:30",
+      "observed_at": "2026-11-29T00:00+05:30",
       "source": "open-meteo",
-      "temp_c": 17.9,
-      "apparent_temp_c": 18.6,
-      "humidity_pct": 76,
-      "wind_kmh": 3.6,
-      "wind_gust_kmh": 6.1,
+      "temp_c": 15.9,
+      "apparent_temp_c": 16.4,
+      "humidity_pct": 83,
+      "wind_kmh": 3.1,
+      "wind_gust_kmh": 4.7,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
       "uv_index": 3.9,
       "weather_code": 0,
-      "us_aqi": 255.0,
-      "eu_aqi": 135.0,
-      "pm2_5": 228.6,
-      "pm10": 230.0,
-      "no2": 116.3,
-      "ozone": 20.0,
+      "us_aqi": 257.0,
+      "eu_aqi": 131.0,
+      "pm2_5": 216.5,
+      "pm10": 217.9,
+      "no2": 85.5,
+      "ozone": 29.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Very Unhealthy",
@@ -1778,25 +1733,10 @@
           "category": "aqi",
           "level": "red",
           "title": "Air Quality: Very Unhealthy",
-          "detail": "US AQI 255; reduce prolonged outdoor exertion."
+          "detail": "US AQI 257; reduce prolonged outdoor exertion."
         }
       ],
       "hourly_rain": [
-        {
-          "time_iso": "2026-11-28T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-11-28T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-11-28T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2026-11-29T00:00",
           "rain_mm": 0.0,
@@ -1899,6 +1839,21 @@
         },
         {
           "time_iso": "2026-11-29T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-11-29T23:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
