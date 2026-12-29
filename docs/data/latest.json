@@ -1,15 +1,39 @@
 {
-  "generated_at": "2026-12-29T07:01:43+05:30",
+  "generated_at": "2026-12-29T20:08:47+05:30",
   "station_count": 12,
-  "alert_count": 4,
+  "alert_count": 8,
   "alerts": [
+    {
+      "station_code": "CLT",
+      "station_name": "Kozhikode",
+      "category": "aqi",
+      "level": "yellow",
+      "title": "Air Quality: Sensitive Groups",
+      "detail": "US AQI 127; reduce prolonged outdoor exertion."
+    },
+    {
+      "station_code": "COK",
+      "station_name": "Kochi",
+      "category": "aqi",
+      "level": "orange",
+      "title": "Air Quality: Unhealthy",
+      "detail": "US AQI 165; reduce prolonged outdoor exertion."
+    },
+    {
+      "station_code": "TRV",
+      "station_name": "Thiruvananthapuram",
+      "category": "aqi",
+      "level": "yellow",
+      "title": "Air Quality: Sensitive Groups",
+      "detail": "US AQI 113; reduce prolonged outdoor exertion."
+    },
     {
       "station_code": "CNN",
       "station_name": "Kannur",
       "category": "aqi",
       "level": "yellow",
       "title": "Air Quality: Sensitive Groups",
-      "detail": "US AQI 108; reduce prolonged outdoor exertion."
+      "detail": "US AQI 125; reduce prolonged outdoor exertion."
     },
     {
       "station_code": "WYD",
@@ -17,7 +41,15 @@
       "category": "aqi",
       "level": "yellow",
       "title": "Air Quality: Sensitive Groups",
-      "detail": "US AQI 115; reduce prolonged outdoor exertion."
+      "detail": "US AQI 113; reduce prolonged outdoor exertion."
+    },
+    {
+      "station_code": "ALP",
+      "station_name": "Alappuzha",
+      "category": "aqi",
+      "level": "orange",
+      "title": "Air Quality: Unhealthy",
+      "detail": "US AQI 158; reduce prolonged outdoor exertion."
     },
     {
       "station_code": "BOM",
@@ -25,7 +57,7 @@
       "category": "aqi",
       "level": "yellow",
       "title": "Air Quality: Sensitive Groups",
-      "detail": "US AQI 126; reduce prolonged outdoor exertion."
+      "detail": "US AQI 140; reduce prolonged outdoor exertion."
     },
     {
       "station_code": "DEL",
@@ -33,7 +65,7 @@
       "category": "aqi",
       "level": "orange",
       "title": "Air Quality: Unhealthy",
-      "detail": "US AQI 162; reduce prolonged outdoor exertion."
+      "detail": "US AQI 164; reduce prolonged outdoor exertion."
     }
   ],
   "stations": [
@@ -44,94 +76,36 @@
       "zone": "kerala",
       "latitude": 11.2588,
       "longitude": 75.7804,
-      "observed_at": "2026-12-29T07:00+05:30",
+      "observed_at": "2026-12-29T20:00+05:30",
       "source": "open-meteo",
-      "temp_c": 23.7,
-      "apparent_temp_c": 29.1,
-      "humidity_pct": 97,
-      "wind_kmh": 1.3,
-      "wind_gust_kmh": 4.0,
+      "temp_c": 27.9,
+      "apparent_temp_c": 32.9,
+      "humidity_pct": 82,
+      "wind_kmh": 10.0,
+      "wind_gust_kmh": 19.4,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
       "uv_index": 7.2,
-      "weather_code": 2,
-      "us_aqi": 87.0,
-      "eu_aqi": 52.0,
-      "pm2_5": 35.4,
-      "pm10": 40.4,
-      "no2": 7.7,
-      "ozone": 96.0,
+      "weather_code": 3,
+      "us_aqi": 127.0,
+      "eu_aqi": 64.0,
+      "pm2_5": 25.7,
+      "pm10": 30.7,
+      "no2": 2.1,
+      "ozone": 127.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
-      "aqi_band": "Moderate",
-      "aqi_level": "watch",
-      "alerts": [],
+      "aqi_band": "Sensitive Groups",
+      "aqi_level": "yellow",
+      "alerts": [
+        {
+          "category": "aqi",
+          "level": "yellow",
+          "title": "Air Quality: Sensitive Groups",
+          "detail": "US AQI 127; reduce prolonged outdoor exertion."
+        }
+      ],
       "hourly_rain": [
-        {
-          "time_iso": "2026-12-29T07:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T08:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T09:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T10:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T11:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T12:00",
-          "rain_mm": 0.0,
-          "precip_prob": 1
-        },
-        {
-          "time_iso": "2026-12-29T13:00",
-          "rain_mm": 0.0,
-          "precip_prob": 3
-        },
-        {
-          "time_iso": "2026-12-29T14:00",
-          "rain_mm": 0.0,
-          "precip_prob": 4
-        },
-        {
-          "time_iso": "2026-12-29T15:00",
-          "rain_mm": 0.0,
-          "precip_prob": 6
-        },
-        {
-          "time_iso": "2026-12-29T16:00",
-          "rain_mm": 0.0,
-          "precip_prob": 8
-        },
-        {
-          "time_iso": "2026-12-29T17:00",
-          "rain_mm": 0.0,
-          "precip_prob": 8
-        },
-        {
-          "time_iso": "2026-12-29T18:00",
-          "rain_mm": 0.0,
-          "precip_prob": 6
-        },
-        {
-          "time_iso": "2026-12-29T19:00",
-          "rain_mm": 0.0,
-          "precip_prob": 2
-        },
         {
           "time_iso": "2026-12-29T20:00",
           "rain_mm": 0.0,
@@ -145,47 +119,112 @@
         {
           "time_iso": "2026-12-29T22:00",
           "rain_mm": 0.0,
-          "precip_prob": 1
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-29T23:00",
           "rain_mm": 0.0,
-          "precip_prob": 2
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T00:00",
           "rain_mm": 0.0,
-          "precip_prob": 4
+          "precip_prob": 1
         },
         {
           "time_iso": "2026-12-30T01:00",
           "rain_mm": 0.0,
-          "precip_prob": 7
+          "precip_prob": 3
         },
         {
           "time_iso": "2026-12-30T02:00",
           "rain_mm": 0.0,
-          "precip_prob": 8
+          "precip_prob": 4
         },
         {
           "time_iso": "2026-12-30T03:00",
           "rain_mm": 0.0,
-          "precip_prob": 7
+          "precip_prob": 3
         },
         {
           "time_iso": "2026-12-30T04:00",
           "rain_mm": 0.0,
-          "precip_prob": 4
+          "precip_prob": 1
         },
         {
           "time_iso": "2026-12-30T05:00",
           "rain_mm": 0.0,
-          "precip_prob": 2
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T06:00",
           "rain_mm": 0.0,
-          "precip_prob": 1
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T07:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T08:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T09:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T10:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T11:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T12:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T13:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T14:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T15:00",
+          "rain_mm": 0.0,
+          "precip_prob": 6
+        },
+        {
+          "time_iso": "2026-12-30T16:00",
+          "rain_mm": 0.0,
+          "precip_prob": 14
+        },
+        {
+          "time_iso": "2026-12-30T17:00",
+          "rain_mm": 0.0,
+          "precip_prob": 22
+        },
+        {
+          "time_iso": "2026-12-30T18:00",
+          "rain_mm": 0.0,
+          "precip_prob": 30
+        },
+        {
+          "time_iso": "2026-12-30T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 38
         }
       ]
     },
@@ -196,123 +235,65 @@
       "zone": "kerala",
       "latitude": 9.9312,
       "longitude": 76.2673,
-      "observed_at": "2026-12-29T07:00+05:30",
+      "observed_at": "2026-12-29T20:00+05:30",
       "source": "open-meteo",
-      "temp_c": 26.1,
-      "apparent_temp_c": 30.6,
-      "humidity_pct": 83,
-      "wind_kmh": 6.0,
-      "wind_gust_kmh": 12.2,
+      "temp_c": 29.5,
+      "apparent_temp_c": 34.2,
+      "humidity_pct": 68,
+      "wind_kmh": 5.4,
+      "wind_gust_kmh": 15.5,
       "rain_now_mm": 0.0,
-      "rain_24h_mm": 2.0,
-      "uv_index": 7.3,
-      "weather_code": 2,
-      "us_aqi": 93.0,
-      "eu_aqi": 48.0,
-      "pm2_5": 28.8,
-      "pm10": 30.3,
-      "no2": 23.6,
-      "ozone": 28.0,
+      "rain_24h_mm": 0.3,
+      "uv_index": 7.4,
+      "weather_code": 3,
+      "us_aqi": 165.0,
+      "eu_aqi": 50.0,
+      "pm2_5": 32.0,
+      "pm10": 36.3,
+      "no2": 19.3,
+      "ozone": 109.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
-      "aqi_band": "Moderate",
-      "aqi_level": "watch",
-      "alerts": [],
+      "aqi_band": "Unhealthy",
+      "aqi_level": "orange",
+      "alerts": [
+        {
+          "category": "aqi",
+          "level": "orange",
+          "title": "Air Quality: Unhealthy",
+          "detail": "US AQI 165; reduce prolonged outdoor exertion."
+        }
+      ],
       "hourly_rain": [
         {
-          "time_iso": "2026-12-29T07:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T08:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T09:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T10:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T11:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T12:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T13:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T14:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T15:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T16:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T17:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T18:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T19:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
           "time_iso": "2026-12-29T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 2
+        },
+        {
+          "time_iso": "2026-12-29T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 2
+        },
+        {
+          "time_iso": "2026-12-29T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 3
+        },
+        {
+          "time_iso": "2026-12-29T23:00",
           "rain_mm": 0.0,
           "precip_prob": 4
         },
         {
-          "time_iso": "2026-12-29T21:00",
-          "rain_mm": 0.6,
-          "precip_prob": 16
-        },
-        {
-          "time_iso": "2026-12-29T22:00",
-          "rain_mm": 1.3,
-          "precip_prob": 32
-        },
-        {
-          "time_iso": "2026-12-29T23:00",
-          "rain_mm": 0.1,
-          "precip_prob": 41
-        },
-        {
           "time_iso": "2026-12-30T00:00",
           "rain_mm": 0.0,
-          "precip_prob": 36
+          "precip_prob": 8
         },
         {
           "time_iso": "2026-12-30T01:00",
           "rain_mm": 0.0,
-          "precip_prob": 24
+          "precip_prob": 12
         },
         {
           "time_iso": "2026-12-30T02:00",
@@ -322,12 +303,12 @@
         {
           "time_iso": "2026-12-30T03:00",
           "rain_mm": 0.0,
-          "precip_prob": 9
+          "precip_prob": 11
         },
         {
           "time_iso": "2026-12-30T04:00",
           "rain_mm": 0.0,
-          "precip_prob": 5
+          "precip_prob": 6
         },
         {
           "time_iso": "2026-12-30T05:00",
@@ -338,6 +319,71 @@
           "time_iso": "2026-12-30T06:00",
           "rain_mm": 0.0,
           "precip_prob": 1
+        },
+        {
+          "time_iso": "2026-12-30T07:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T08:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T09:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T10:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T11:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T12:00",
+          "rain_mm": 0.0,
+          "precip_prob": 5
+        },
+        {
+          "time_iso": "2026-12-30T13:00",
+          "rain_mm": 0.1,
+          "precip_prob": 12
+        },
+        {
+          "time_iso": "2026-12-30T14:00",
+          "rain_mm": 0.2,
+          "precip_prob": 16
+        },
+        {
+          "time_iso": "2026-12-30T15:00",
+          "rain_mm": 0.0,
+          "precip_prob": 11
+        },
+        {
+          "time_iso": "2026-12-30T16:00",
+          "rain_mm": 0.0,
+          "precip_prob": 4
+        },
+        {
+          "time_iso": "2026-12-30T17:00",
+          "rain_mm": 0.0,
+          "precip_prob": 2
+        },
+        {
+          "time_iso": "2026-12-30T18:00",
+          "rain_mm": 0.0,
+          "precip_prob": 13
+        },
+        {
+          "time_iso": "2026-12-30T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 30
         }
       ]
     },
@@ -348,148 +394,155 @@
       "zone": "kerala",
       "latitude": 8.5241,
       "longitude": 76.9366,
-      "observed_at": "2026-12-29T07:00+05:30",
+      "observed_at": "2026-12-29T20:00+05:30",
       "source": "open-meteo",
-      "temp_c": 26.0,
-      "apparent_temp_c": 29.6,
-      "humidity_pct": 78,
-      "wind_kmh": 8.4,
-      "wind_gust_kmh": 15.1,
+      "temp_c": 28.5,
+      "apparent_temp_c": 34.1,
+      "humidity_pct": 77,
+      "wind_kmh": 4.0,
+      "wind_gust_kmh": 9.7,
       "rain_now_mm": 0.0,
-      "rain_24h_mm": 3.3,
+      "rain_24h_mm": 0.7,
       "uv_index": 7.5,
       "weather_code": 1,
-      "us_aqi": 70.0,
-      "eu_aqi": 48.0,
-      "pm2_5": 16.9,
-      "pm10": 21.7,
-      "no2": 5.2,
-      "ozone": 108.0,
-      "rain_band": "Light Rain",
+      "us_aqi": 113.0,
+      "eu_aqi": 61.0,
+      "pm2_5": 16.4,
+      "pm10": 21.1,
+      "no2": 3.7,
+      "ozone": 121.0,
+      "rain_band": "Dry / Trace",
       "rain_level": "none",
-      "aqi_band": "Moderate",
-      "aqi_level": "watch",
-      "alerts": [],
+      "aqi_band": "Sensitive Groups",
+      "aqi_level": "yellow",
+      "alerts": [
+        {
+          "category": "aqi",
+          "level": "yellow",
+          "title": "Air Quality: Sensitive Groups",
+          "detail": "US AQI 113; reduce prolonged outdoor exertion."
+        }
+      ],
       "hourly_rain": [
-        {
-          "time_iso": "2026-12-29T07:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T08:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T09:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T10:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T11:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T12:00",
-          "rain_mm": 0.2,
-          "precip_prob": 28
-        },
-        {
-          "time_iso": "2026-12-29T13:00",
-          "rain_mm": 0.3,
-          "precip_prob": 67
-        },
-        {
-          "time_iso": "2026-12-29T14:00",
-          "rain_mm": 0.1,
-          "precip_prob": 94
-        },
-        {
-          "time_iso": "2026-12-29T15:00",
-          "rain_mm": 0.4,
-          "precip_prob": 99
-        },
-        {
-          "time_iso": "2026-12-29T16:00",
-          "rain_mm": 0.6,
-          "precip_prob": 92
-        },
-        {
-          "time_iso": "2026-12-29T17:00",
-          "rain_mm": 1.1,
-          "precip_prob": 82
-        },
-        {
-          "time_iso": "2026-12-29T18:00",
-          "rain_mm": 0.5,
-          "precip_prob": 71
-        },
-        {
-          "time_iso": "2026-12-29T19:00",
-          "rain_mm": 0.0,
-          "precip_prob": 56
-        },
         {
           "time_iso": "2026-12-29T20:00",
           "rain_mm": 0.0,
-          "precip_prob": 45
+          "precip_prob": 10
         },
         {
           "time_iso": "2026-12-29T21:00",
           "rain_mm": 0.0,
-          "precip_prob": 39
+          "precip_prob": 8
         },
         {
           "time_iso": "2026-12-29T22:00",
           "rain_mm": 0.0,
-          "precip_prob": 36
+          "precip_prob": 15
         },
         {
           "time_iso": "2026-12-29T23:00",
           "rain_mm": 0.0,
-          "precip_prob": 33
+          "precip_prob": 22
         },
         {
           "time_iso": "2026-12-30T00:00",
-          "rain_mm": 0.1,
-          "precip_prob": 28
+          "rain_mm": 0.0,
+          "precip_prob": 24
         },
         {
           "time_iso": "2026-12-30T01:00",
           "rain_mm": 0.0,
-          "precip_prob": 22
+          "precip_prob": 25
         },
         {
           "time_iso": "2026-12-30T02:00",
           "rain_mm": 0.0,
-          "precip_prob": 18
+          "precip_prob": 25
         },
         {
           "time_iso": "2026-12-30T03:00",
           "rain_mm": 0.0,
-          "precip_prob": 16
+          "precip_prob": 23
         },
         {
           "time_iso": "2026-12-30T04:00",
           "rain_mm": 0.0,
-          "precip_prob": 15
+          "precip_prob": 21
         },
         {
           "time_iso": "2026-12-30T05:00",
           "rain_mm": 0.0,
-          "precip_prob": 14
+          "precip_prob": 18
         },
         {
           "time_iso": "2026-12-30T06:00",
           "rain_mm": 0.0,
-          "precip_prob": 13
+          "precip_prob": 16
+        },
+        {
+          "time_iso": "2026-12-30T07:00",
+          "rain_mm": 0.0,
+          "precip_prob": 14
+        },
+        {
+          "time_iso": "2026-12-30T08:00",
+          "rain_mm": 0.0,
+          "precip_prob": 12
+        },
+        {
+          "time_iso": "2026-12-30T09:00",
+          "rain_mm": 0.0,
+          "precip_prob": 9
+        },
+        {
+          "time_iso": "2026-12-30T10:00",
+          "rain_mm": 0.0,
+          "precip_prob": 7
+        },
+        {
+          "time_iso": "2026-12-30T11:00",
+          "rain_mm": 0.0,
+          "precip_prob": 10
+        },
+        {
+          "time_iso": "2026-12-30T12:00",
+          "rain_mm": 0.0,
+          "precip_prob": 23
+        },
+        {
+          "time_iso": "2026-12-30T13:00",
+          "rain_mm": 0.3,
+          "precip_prob": 42
+        },
+        {
+          "time_iso": "2026-12-30T14:00",
+          "rain_mm": 0.1,
+          "precip_prob": 57
+        },
+        {
+          "time_iso": "2026-12-30T15:00",
+          "rain_mm": 0.2,
+          "precip_prob": 66
+        },
+        {
+          "time_iso": "2026-12-30T16:00",
+          "rain_mm": 0.1,
+          "precip_prob": 71
+        },
+        {
+          "time_iso": "2026-12-30T17:00",
+          "rain_mm": 0.0,
+          "precip_prob": 69
+        },
+        {
+          "time_iso": "2026-12-30T18:00",
+          "rain_mm": 0.0,
+          "precip_prob": 55
+        },
+        {
+          "time_iso": "2026-12-30T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 35
         }
       ]
     },
@@ -500,94 +553,29 @@
       "zone": "kerala",
       "latitude": 10.5276,
       "longitude": 76.2144,
-      "observed_at": "2026-12-29T07:00+05:30",
+      "observed_at": "2026-12-29T20:00+05:30",
       "source": "open-meteo",
-      "temp_c": 26.9,
-      "apparent_temp_c": 29.3,
-      "humidity_pct": 70,
-      "wind_kmh": 13.8,
-      "wind_gust_kmh": 28.4,
+      "temp_c": 28.9,
+      "apparent_temp_c": 33.7,
+      "humidity_pct": 73,
+      "wind_kmh": 7.3,
+      "wind_gust_kmh": 22.0,
       "rain_now_mm": 0.0,
-      "rain_24h_mm": 0.0,
+      "rain_24h_mm": 0.8,
       "uv_index": 7.3,
-      "weather_code": 2,
-      "us_aqi": 75.0,
-      "eu_aqi": 40.0,
-      "pm2_5": 15.4,
-      "pm10": 17.2,
-      "no2": 13.2,
-      "ozone": 35.0,
+      "weather_code": 3,
+      "us_aqi": 72.0,
+      "eu_aqi": 44.0,
+      "pm2_5": 21.3,
+      "pm10": 24.6,
+      "no2": 10.4,
+      "ozone": 93.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Moderate",
       "aqi_level": "watch",
       "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2026-12-29T07:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T08:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T09:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T10:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T11:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T12:00",
-          "rain_mm": 0.0,
-          "precip_prob": 1
-        },
-        {
-          "time_iso": "2026-12-29T13:00",
-          "rain_mm": 0.0,
-          "precip_prob": 2
-        },
-        {
-          "time_iso": "2026-12-29T14:00",
-          "rain_mm": 0.0,
-          "precip_prob": 4
-        },
-        {
-          "time_iso": "2026-12-29T15:00",
-          "rain_mm": 0.0,
-          "precip_prob": 8
-        },
-        {
-          "time_iso": "2026-12-29T16:00",
-          "rain_mm": 0.0,
-          "precip_prob": 14
-        },
-        {
-          "time_iso": "2026-12-29T17:00",
-          "rain_mm": 0.0,
-          "precip_prob": 16
-        },
-        {
-          "time_iso": "2026-12-29T18:00",
-          "rain_mm": 0.0,
-          "precip_prob": 12
-        },
-        {
-          "time_iso": "2026-12-29T19:00",
-          "rain_mm": 0.0,
-          "precip_prob": 5
-        },
         {
           "time_iso": "2026-12-29T20:00",
           "rain_mm": 0.0,
@@ -596,27 +584,27 @@
         {
           "time_iso": "2026-12-29T21:00",
           "rain_mm": 0.0,
-          "precip_prob": 1
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-29T22:00",
           "rain_mm": 0.0,
-          "precip_prob": 6
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-29T23:00",
           "rain_mm": 0.0,
-          "precip_prob": 8
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T00:00",
           "rain_mm": 0.0,
-          "precip_prob": 6
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T01:00",
           "rain_mm": 0.0,
-          "precip_prob": 3
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T02:00",
@@ -642,6 +630,71 @@
           "time_iso": "2026-12-30T06:00",
           "rain_mm": 0.0,
           "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T07:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T08:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T09:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T10:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T11:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T12:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T13:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T14:00",
+          "rain_mm": 0.0,
+          "precip_prob": 2
+        },
+        {
+          "time_iso": "2026-12-30T15:00",
+          "rain_mm": 0.0,
+          "precip_prob": 10
+        },
+        {
+          "time_iso": "2026-12-30T16:00",
+          "rain_mm": 0.0,
+          "precip_prob": 22
+        },
+        {
+          "time_iso": "2026-12-30T17:00",
+          "rain_mm": 0.1,
+          "precip_prob": 29
+        },
+        {
+          "time_iso": "2026-12-30T18:00",
+          "rain_mm": 0.2,
+          "precip_prob": 29
+        },
+        {
+          "time_iso": "2026-12-30T19:00",
+          "rain_mm": 0.5,
+          "precip_prob": 24
         }
       ]
     },
@@ -652,23 +705,23 @@
       "zone": "kerala",
       "latitude": 11.8745,
       "longitude": 75.3704,
-      "observed_at": "2026-12-29T07:00+05:30",
+      "observed_at": "2026-12-29T20:00+05:30",
       "source": "open-meteo",
-      "temp_c": 24.6,
-      "apparent_temp_c": 29.2,
-      "humidity_pct": 89,
-      "wind_kmh": 4.5,
-      "wind_gust_kmh": 11.2,
+      "temp_c": 27.7,
+      "apparent_temp_c": 33.4,
+      "humidity_pct": 83,
+      "wind_kmh": 4.7,
+      "wind_gust_kmh": 10.1,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
-      "uv_index": 7.1,
+      "uv_index": 6.8,
       "weather_code": 2,
-      "us_aqi": 108.0,
-      "eu_aqi": 51.0,
-      "pm2_5": 33.9,
-      "pm10": 36.3,
-      "no2": 11.9,
-      "ozone": 59.0,
+      "us_aqi": 125.0,
+      "eu_aqi": 57.0,
+      "pm2_5": 33.6,
+      "pm10": 38.1,
+      "no2": 12.3,
+      "ozone": 117.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Sensitive Groups",
@@ -678,75 +731,10 @@
           "category": "aqi",
           "level": "yellow",
           "title": "Air Quality: Sensitive Groups",
-          "detail": "US AQI 108; reduce prolonged outdoor exertion."
+          "detail": "US AQI 125; reduce prolonged outdoor exertion."
         }
       ],
       "hourly_rain": [
-        {
-          "time_iso": "2026-12-29T07:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T08:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T09:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T10:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T11:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T12:00",
-          "rain_mm": 0.0,
-          "precip_prob": 1
-        },
-        {
-          "time_iso": "2026-12-29T13:00",
-          "rain_mm": 0.0,
-          "precip_prob": 3
-        },
-        {
-          "time_iso": "2026-12-29T14:00",
-          "rain_mm": 0.0,
-          "precip_prob": 4
-        },
-        {
-          "time_iso": "2026-12-29T15:00",
-          "rain_mm": 0.0,
-          "precip_prob": 3
-        },
-        {
-          "time_iso": "2026-12-29T16:00",
-          "rain_mm": 0.0,
-          "precip_prob": 1
-        },
-        {
-          "time_iso": "2026-12-29T17:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T18:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T19:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2026-12-29T20:00",
           "rain_mm": 0.0,
@@ -799,6 +787,71 @@
         },
         {
           "time_iso": "2026-12-30T06:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T07:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T08:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T09:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T10:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T11:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T12:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T13:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T14:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T15:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T16:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T17:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T18:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T19:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -811,23 +864,23 @@
       "zone": "kerala",
       "latitude": 11.6103,
       "longitude": 76.0828,
-      "observed_at": "2026-12-29T07:00+05:30",
+      "observed_at": "2026-12-29T20:00+05:30",
       "source": "open-meteo",
-      "temp_c": 18.0,
-      "apparent_temp_c": 20.6,
-      "humidity_pct": 100,
-      "wind_kmh": 2.6,
-      "wind_gust_kmh": 7.9,
+      "temp_c": 23.1,
+      "apparent_temp_c": 27.0,
+      "humidity_pct": 86,
+      "wind_kmh": 2.1,
+      "wind_gust_kmh": 4.0,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
-      "uv_index": 7.3,
-      "weather_code": 45,
-      "us_aqi": 115.0,
-      "eu_aqi": 55.0,
-      "pm2_5": 41.0,
-      "pm10": 41.1,
-      "no2": 24.5,
-      "ozone": 23.0,
+      "uv_index": 7.1,
+      "weather_code": 2,
+      "us_aqi": 113.0,
+      "eu_aqi": 54.0,
+      "pm2_5": 39.2,
+      "pm10": 41.3,
+      "no2": 25.5,
+      "ozone": 72.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Sensitive Groups",
@@ -837,75 +890,10 @@
           "category": "aqi",
           "level": "yellow",
           "title": "Air Quality: Sensitive Groups",
-          "detail": "US AQI 115; reduce prolonged outdoor exertion."
+          "detail": "US AQI 113; reduce prolonged outdoor exertion."
         }
       ],
       "hourly_rain": [
-        {
-          "time_iso": "2026-12-29T07:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T08:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T09:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T10:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T11:00",
-          "rain_mm": 0.0,
-          "precip_prob": 2
-        },
-        {
-          "time_iso": "2026-12-29T12:00",
-          "rain_mm": 0.0,
-          "precip_prob": 22
-        },
-        {
-          "time_iso": "2026-12-29T13:00",
-          "rain_mm": 0.0,
-          "precip_prob": 49
-        },
-        {
-          "time_iso": "2026-12-29T14:00",
-          "rain_mm": 0.0,
-          "precip_prob": 69
-        },
-        {
-          "time_iso": "2026-12-29T15:00",
-          "rain_mm": 0.0,
-          "precip_prob": 76
-        },
-        {
-          "time_iso": "2026-12-29T16:00",
-          "rain_mm": 0.0,
-          "precip_prob": 75
-        },
-        {
-          "time_iso": "2026-12-29T17:00",
-          "rain_mm": 0.0,
-          "precip_prob": 67
-        },
-        {
-          "time_iso": "2026-12-29T18:00",
-          "rain_mm": 0.0,
-          "precip_prob": 47
-        },
-        {
-          "time_iso": "2026-12-29T19:00",
-          "rain_mm": 0.0,
-          "precip_prob": 19
-        },
         {
           "time_iso": "2026-12-29T20:00",
           "rain_mm": 0.0,
@@ -919,37 +907,37 @@
         {
           "time_iso": "2026-12-29T22:00",
           "rain_mm": 0.0,
-          "precip_prob": 1
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-29T23:00",
           "rain_mm": 0.0,
-          "precip_prob": 6
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T00:00",
           "rain_mm": 0.0,
-          "precip_prob": 8
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T01:00",
           "rain_mm": 0.0,
-          "precip_prob": 10
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T02:00",
           "rain_mm": 0.0,
-          "precip_prob": 10
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T03:00",
           "rain_mm": 0.0,
-          "precip_prob": 7
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T04:00",
           "rain_mm": 0.0,
-          "precip_prob": 3
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T05:00",
@@ -960,6 +948,71 @@
           "time_iso": "2026-12-30T06:00",
           "rain_mm": 0.0,
           "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T07:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T08:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T09:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T10:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T11:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T12:00",
+          "rain_mm": 0.0,
+          "precip_prob": 15
+        },
+        {
+          "time_iso": "2026-12-30T13:00",
+          "rain_mm": 0.0,
+          "precip_prob": 36
+        },
+        {
+          "time_iso": "2026-12-30T14:00",
+          "rain_mm": 0.0,
+          "precip_prob": 51
+        },
+        {
+          "time_iso": "2026-12-30T15:00",
+          "rain_mm": 0.0,
+          "precip_prob": 53
+        },
+        {
+          "time_iso": "2026-12-30T16:00",
+          "rain_mm": 0.0,
+          "precip_prob": 48
+        },
+        {
+          "time_iso": "2026-12-30T17:00",
+          "rain_mm": 0.0,
+          "precip_prob": 45
+        },
+        {
+          "time_iso": "2026-12-30T18:00",
+          "rain_mm": 0.0,
+          "precip_prob": 48
+        },
+        {
+          "time_iso": "2026-12-30T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 53
         }
       ]
     },
@@ -970,148 +1023,155 @@
       "zone": "kerala",
       "latitude": 9.4981,
       "longitude": 76.3388,
-      "observed_at": "2026-12-29T07:00+05:30",
+      "observed_at": "2026-12-29T20:00+05:30",
       "source": "open-meteo",
-      "temp_c": 25.3,
-      "apparent_temp_c": 31.6,
-      "humidity_pct": 100,
-      "wind_kmh": 4.0,
-      "wind_gust_kmh": 9.0,
+      "temp_c": 28.0,
+      "apparent_temp_c": 35.0,
+      "humidity_pct": 87,
+      "wind_kmh": 1.7,
+      "wind_gust_kmh": 4.7,
       "rain_now_mm": 0.0,
-      "rain_24h_mm": 0.0,
-      "uv_index": 7.4,
-      "weather_code": 45,
-      "us_aqi": 96.0,
+      "rain_24h_mm": 0.4,
+      "uv_index": 7.5,
+      "weather_code": 2,
+      "us_aqi": 158.0,
       "eu_aqi": 56.0,
-      "pm2_5": 42.3,
-      "pm10": 48.1,
-      "no2": 17.5,
-      "ozone": 80.0,
+      "pm2_5": 32.0,
+      "pm10": 37.4,
+      "no2": 17.2,
+      "ozone": 116.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
-      "aqi_band": "Moderate",
-      "aqi_level": "watch",
-      "alerts": [],
+      "aqi_band": "Unhealthy",
+      "aqi_level": "orange",
+      "alerts": [
+        {
+          "category": "aqi",
+          "level": "orange",
+          "title": "Air Quality: Unhealthy",
+          "detail": "US AQI 158; reduce prolonged outdoor exertion."
+        }
+      ],
       "hourly_rain": [
-        {
-          "time_iso": "2026-12-29T07:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T08:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T09:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T10:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T11:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T12:00",
-          "rain_mm": 0.0,
-          "precip_prob": 17
-        },
-        {
-          "time_iso": "2026-12-29T13:00",
-          "rain_mm": 0.0,
-          "precip_prob": 41
-        },
-        {
-          "time_iso": "2026-12-29T14:00",
-          "rain_mm": 0.0,
-          "precip_prob": 55
-        },
-        {
-          "time_iso": "2026-12-29T15:00",
-          "rain_mm": 0.0,
-          "precip_prob": 50
-        },
-        {
-          "time_iso": "2026-12-29T16:00",
-          "rain_mm": 0.0,
-          "precip_prob": 36
-        },
-        {
-          "time_iso": "2026-12-29T17:00",
-          "rain_mm": 0.0,
-          "precip_prob": 25
-        },
-        {
-          "time_iso": "2026-12-29T18:00",
-          "rain_mm": 0.0,
-          "precip_prob": 22
-        },
-        {
-          "time_iso": "2026-12-29T19:00",
-          "rain_mm": 0.0,
-          "precip_prob": 23
-        },
         {
           "time_iso": "2026-12-29T20:00",
           "rain_mm": 0.0,
-          "precip_prob": 22
+          "precip_prob": 14
         },
         {
           "time_iso": "2026-12-29T21:00",
           "rain_mm": 0.0,
-          "precip_prob": 19
+          "precip_prob": 10
         },
         {
           "time_iso": "2026-12-29T22:00",
           "rain_mm": 0.0,
-          "precip_prob": 15
+          "precip_prob": 4
         },
         {
           "time_iso": "2026-12-29T23:00",
           "rain_mm": 0.0,
-          "precip_prob": 12
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T00:00",
           "rain_mm": 0.0,
-          "precip_prob": 12
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T01:00",
           "rain_mm": 0.0,
-          "precip_prob": 12
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T02:00",
           "rain_mm": 0.0,
-          "precip_prob": 12
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T03:00",
           "rain_mm": 0.0,
-          "precip_prob": 10
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T04:00",
           "rain_mm": 0.0,
-          "precip_prob": 7
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T05:00",
           "rain_mm": 0.0,
-          "precip_prob": 4
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T06:00",
           "rain_mm": 0.0,
-          "precip_prob": 2
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T07:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T08:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T09:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T10:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T11:00",
+          "rain_mm": 0.0,
+          "precip_prob": 6
+        },
+        {
+          "time_iso": "2026-12-30T12:00",
+          "rain_mm": 0.1,
+          "precip_prob": 23
+        },
+        {
+          "time_iso": "2026-12-30T13:00",
+          "rain_mm": 0.1,
+          "precip_prob": 46
+        },
+        {
+          "time_iso": "2026-12-30T14:00",
+          "rain_mm": 0.1,
+          "precip_prob": 63
+        },
+        {
+          "time_iso": "2026-12-30T15:00",
+          "rain_mm": 0.0,
+          "precip_prob": 71
+        },
+        {
+          "time_iso": "2026-12-30T16:00",
+          "rain_mm": 0.0,
+          "precip_prob": 73
+        },
+        {
+          "time_iso": "2026-12-30T17:00",
+          "rain_mm": 0.0,
+          "precip_prob": 69
+        },
+        {
+          "time_iso": "2026-12-30T18:00",
+          "rain_mm": 0.0,
+          "precip_prob": 56
+        },
+        {
+          "time_iso": "2026-12-30T19:00",
+          "rain_mm": 0.1,
+          "precip_prob": 38
         }
       ]
     },
@@ -1122,23 +1182,23 @@
       "zone": "kerala",
       "latitude": 10.7867,
       "longitude": 76.6548,
-      "observed_at": "2026-12-29T07:00+05:30",
+      "observed_at": "2026-12-29T20:00+05:30",
       "source": "open-meteo",
-      "temp_c": 25.6,
-      "apparent_temp_c": 29.0,
-      "humidity_pct": 80,
-      "wind_kmh": 9.6,
-      "wind_gust_kmh": 19.4,
+      "temp_c": 29.6,
+      "apparent_temp_c": 32.0,
+      "humidity_pct": 55,
+      "wind_kmh": 8.4,
+      "wind_gust_kmh": 14.0,
       "rain_now_mm": 0.0,
-      "rain_24h_mm": 0.1,
-      "uv_index": 7.3,
-      "weather_code": 1,
-      "us_aqi": 64.0,
-      "eu_aqi": 41.0,
-      "pm2_5": 17.2,
-      "pm10": 21.2,
-      "no2": 10.8,
-      "ozone": 52.0,
+      "rain_24h_mm": 0.0,
+      "uv_index": 7.4,
+      "weather_code": 3,
+      "us_aqi": 75.0,
+      "eu_aqi": 45.0,
+      "pm2_5": 11.7,
+      "pm10": 12.6,
+      "no2": 7.5,
+      "ozone": 105.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Moderate",
@@ -1146,124 +1206,124 @@
       "alerts": [],
       "hourly_rain": [
         {
-          "time_iso": "2026-12-29T07:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T08:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T09:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T10:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T11:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T12:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T13:00",
-          "rain_mm": 0.0,
-          "precip_prob": 1
-        },
-        {
-          "time_iso": "2026-12-29T14:00",
-          "rain_mm": 0.0,
-          "precip_prob": 2
-        },
-        {
-          "time_iso": "2026-12-29T15:00",
-          "rain_mm": 0.0,
-          "precip_prob": 4
-        },
-        {
-          "time_iso": "2026-12-29T16:00",
-          "rain_mm": 0.0,
-          "precip_prob": 7
-        },
-        {
-          "time_iso": "2026-12-29T17:00",
-          "rain_mm": 0.0,
-          "precip_prob": 10
-        },
-        {
-          "time_iso": "2026-12-29T18:00",
-          "rain_mm": 0.0,
-          "precip_prob": 12
-        },
-        {
-          "time_iso": "2026-12-29T19:00",
-          "rain_mm": 0.0,
-          "precip_prob": 14
-        },
-        {
           "time_iso": "2026-12-29T20:00",
           "rain_mm": 0.0,
-          "precip_prob": 14
+          "precip_prob": 4
         },
         {
           "time_iso": "2026-12-29T21:00",
           "rain_mm": 0.0,
-          "precip_prob": 11
+          "precip_prob": 4
         },
         {
           "time_iso": "2026-12-29T22:00",
           "rain_mm": 0.0,
-          "precip_prob": 7
+          "precip_prob": 3
         },
         {
           "time_iso": "2026-12-29T23:00",
           "rain_mm": 0.0,
-          "precip_prob": 4
+          "precip_prob": 2
         },
         {
           "time_iso": "2026-12-30T00:00",
-          "rain_mm": 0.1,
-          "precip_prob": 4
-        },
-        {
-          "time_iso": "2026-12-30T01:00",
-          "rain_mm": 0.0,
-          "precip_prob": 5
-        },
-        {
-          "time_iso": "2026-12-30T02:00",
-          "rain_mm": 0.0,
-          "precip_prob": 6
-        },
-        {
-          "time_iso": "2026-12-30T03:00",
-          "rain_mm": 0.0,
-          "precip_prob": 5
-        },
-        {
-          "time_iso": "2026-12-30T04:00",
-          "rain_mm": 0.0,
-          "precip_prob": 3
-        },
-        {
-          "time_iso": "2026-12-30T05:00",
           "rain_mm": 0.0,
           "precip_prob": 2
         },
         {
-          "time_iso": "2026-12-30T06:00",
+          "time_iso": "2026-12-30T01:00",
+          "rain_mm": 0.0,
+          "precip_prob": 2
+        },
+        {
+          "time_iso": "2026-12-30T02:00",
+          "rain_mm": 0.0,
+          "precip_prob": 2
+        },
+        {
+          "time_iso": "2026-12-30T03:00",
           "rain_mm": 0.0,
           "precip_prob": 1
+        },
+        {
+          "time_iso": "2026-12-30T04:00",
+          "rain_mm": 0.0,
+          "precip_prob": 1
+        },
+        {
+          "time_iso": "2026-12-30T05:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T06:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T07:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T08:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T09:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T10:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T11:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T12:00",
+          "rain_mm": 0.0,
+          "precip_prob": 1
+        },
+        {
+          "time_iso": "2026-12-30T13:00",
+          "rain_mm": 0.0,
+          "precip_prob": 3
+        },
+        {
+          "time_iso": "2026-12-30T14:00",
+          "rain_mm": 0.0,
+          "precip_prob": 4
+        },
+        {
+          "time_iso": "2026-12-30T15:00",
+          "rain_mm": 0.0,
+          "precip_prob": 3
+        },
+        {
+          "time_iso": "2026-12-30T16:00",
+          "rain_mm": 0.0,
+          "precip_prob": 1
+        },
+        {
+          "time_iso": "2026-12-30T17:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T18:00",
+          "rain_mm": 0.0,
+          "precip_prob": 1
+        },
+        {
+          "time_iso": "2026-12-30T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 4
         }
       ]
     },
@@ -1274,23 +1334,23 @@
       "zone": "india",
       "latitude": 12.9716,
       "longitude": 77.5946,
-      "observed_at": "2026-12-29T07:00+05:30",
+      "observed_at": "2026-12-29T20:00+05:30",
       "source": "open-meteo",
-      "temp_c": 19.2,
-      "apparent_temp_c": 20.5,
-      "humidity_pct": 90,
-      "wind_kmh": 9.8,
-      "wind_gust_kmh": 23.8,
+      "temp_c": 23.0,
+      "apparent_temp_c": 24.6,
+      "humidity_pct": 77,
+      "wind_kmh": 11.3,
+      "wind_gust_kmh": 27.7,
       "rain_now_mm": 0.0,
-      "rain_24h_mm": 0.4,
+      "rain_24h_mm": 0.0,
       "uv_index": 7.3,
-      "weather_code": 3,
+      "weather_code": 1,
       "us_aqi": 61.0,
-      "eu_aqi": 43.0,
-      "pm2_5": 19.8,
-      "pm10": 23.3,
-      "no2": 10.3,
-      "ozone": 53.0,
+      "eu_aqi": 42.0,
+      "pm2_5": 10.9,
+      "pm10": 11.6,
+      "no2": 28.1,
+      "ozone": 47.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Moderate",
@@ -1298,84 +1358,19 @@
       "alerts": [],
       "hourly_rain": [
         {
-          "time_iso": "2026-12-29T07:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T08:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T09:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T10:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T11:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T12:00",
-          "rain_mm": 0.0,
-          "precip_prob": 4
-        },
-        {
-          "time_iso": "2026-12-29T13:00",
-          "rain_mm": 0.0,
-          "precip_prob": 11
-        },
-        {
-          "time_iso": "2026-12-29T14:00",
-          "rain_mm": 0.0,
-          "precip_prob": 20
-        },
-        {
-          "time_iso": "2026-12-29T15:00",
-          "rain_mm": 0.0,
-          "precip_prob": 34
-        },
-        {
-          "time_iso": "2026-12-29T16:00",
-          "rain_mm": 0.1,
-          "precip_prob": 49
-        },
-        {
-          "time_iso": "2026-12-29T17:00",
-          "rain_mm": 0.2,
-          "precip_prob": 59
-        },
-        {
-          "time_iso": "2026-12-29T18:00",
-          "rain_mm": 0.1,
-          "precip_prob": 59
-        },
-        {
-          "time_iso": "2026-12-29T19:00",
-          "rain_mm": 0.0,
-          "precip_prob": 52
-        },
-        {
           "time_iso": "2026-12-29T20:00",
           "rain_mm": 0.0,
-          "precip_prob": 43
+          "precip_prob": 29
         },
         {
           "time_iso": "2026-12-29T21:00",
           "rain_mm": 0.0,
-          "precip_prob": 30
+          "precip_prob": 20
         },
         {
           "time_iso": "2026-12-29T22:00",
           "rain_mm": 0.0,
-          "precip_prob": 14
+          "precip_prob": 10
         },
         {
           "time_iso": "2026-12-29T23:00",
@@ -1390,22 +1385,22 @@
         {
           "time_iso": "2026-12-30T01:00",
           "rain_mm": 0.0,
-          "precip_prob": 1
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T02:00",
           "rain_mm": 0.0,
-          "precip_prob": 2
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T03:00",
           "rain_mm": 0.0,
-          "precip_prob": 1
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T04:00",
           "rain_mm": 0.0,
-          "precip_prob": 1
+          "precip_prob": 0
         },
         {
           "time_iso": "2026-12-30T05:00",
@@ -1416,6 +1411,71 @@
           "time_iso": "2026-12-30T06:00",
           "rain_mm": 0.0,
           "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T07:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T08:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T09:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T10:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T11:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T12:00",
+          "rain_mm": 0.0,
+          "precip_prob": 4
+        },
+        {
+          "time_iso": "2026-12-30T13:00",
+          "rain_mm": 0.0,
+          "precip_prob": 11
+        },
+        {
+          "time_iso": "2026-12-30T14:00",
+          "rain_mm": 0.0,
+          "precip_prob": 18
+        },
+        {
+          "time_iso": "2026-12-30T15:00",
+          "rain_mm": 0.0,
+          "precip_prob": 27
+        },
+        {
+          "time_iso": "2026-12-30T16:00",
+          "rain_mm": 0.0,
+          "precip_prob": 36
+        },
+        {
+          "time_iso": "2026-12-30T17:00",
+          "rain_mm": 0.0,
+          "precip_prob": 41
+        },
+        {
+          "time_iso": "2026-12-30T18:00",
+          "rain_mm": 0.0,
+          "precip_prob": 37
+        },
+        {
+          "time_iso": "2026-12-30T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 28
         }
       ]
     },
@@ -1426,148 +1486,148 @@
       "zone": "india",
       "latitude": 13.0827,
       "longitude": 80.2707,
-      "observed_at": "2026-12-29T07:00+05:30",
+      "observed_at": "2026-12-29T20:00+05:30",
       "source": "open-meteo",
-      "temp_c": 24.0,
-      "apparent_temp_c": 27.6,
-      "humidity_pct": 91,
-      "wind_kmh": 10.0,
-      "wind_gust_kmh": 22.7,
+      "temp_c": 26.9,
+      "apparent_temp_c": 31.1,
+      "humidity_pct": 81,
+      "wind_kmh": 10.6,
+      "wind_gust_kmh": 22.0,
       "rain_now_mm": 0.0,
-      "rain_24h_mm": 3.9,
-      "uv_index": 6.5,
-      "weather_code": 51,
-      "us_aqi": 53.0,
-      "eu_aqi": 26.0,
-      "pm2_5": 6.7,
-      "pm10": 8.8,
-      "no2": 3.8,
-      "ozone": 72.0,
-      "rain_band": "Light Rain",
+      "rain_24h_mm": 2.0,
+      "uv_index": 7.2,
+      "weather_code": 2,
+      "us_aqi": 39.0,
+      "eu_aqi": 27.0,
+      "pm2_5": 8.5,
+      "pm10": 12.0,
+      "no2": 5.5,
+      "ozone": 73.0,
+      "rain_band": "Dry / Trace",
       "rain_level": "none",
-      "aqi_band": "Moderate",
-      "aqi_level": "watch",
+      "aqi_band": "Good",
+      "aqi_level": "none",
       "alerts": [],
       "hourly_rain": [
         {
-          "time_iso": "2026-12-29T07:00",
-          "rain_mm": 0.1,
-          "precip_prob": 56
-        },
-        {
-          "time_iso": "2026-12-29T08:00",
-          "rain_mm": 0.0,
-          "precip_prob": 59
-        },
-        {
-          "time_iso": "2026-12-29T09:00",
+          "time_iso": "2026-12-29T20:00",
           "rain_mm": 0.0,
           "precip_prob": 57
         },
         {
-          "time_iso": "2026-12-29T10:00",
-          "rain_mm": 0.0,
-          "precip_prob": 54
-        },
-        {
-          "time_iso": "2026-12-29T11:00",
-          "rain_mm": 0.0,
-          "precip_prob": 53
-        },
-        {
-          "time_iso": "2026-12-29T12:00",
-          "rain_mm": 0.5,
-          "precip_prob": 59
-        },
-        {
-          "time_iso": "2026-12-29T13:00",
-          "rain_mm": 0.2,
-          "precip_prob": 67
-        },
-        {
-          "time_iso": "2026-12-29T14:00",
-          "rain_mm": 0.2,
-          "precip_prob": 71
-        },
-        {
-          "time_iso": "2026-12-29T15:00",
-          "rain_mm": 0.0,
-          "precip_prob": 64
-        },
-        {
-          "time_iso": "2026-12-29T16:00",
-          "rain_mm": 0.1,
-          "precip_prob": 53
-        },
-        {
-          "time_iso": "2026-12-29T17:00",
-          "rain_mm": 0.0,
-          "precip_prob": 45
-        },
-        {
-          "time_iso": "2026-12-29T18:00",
-          "rain_mm": 0.0,
-          "precip_prob": 46
-        },
-        {
-          "time_iso": "2026-12-29T19:00",
-          "rain_mm": 0.0,
-          "precip_prob": 50
-        },
-        {
-          "time_iso": "2026-12-29T20:00",
-          "rain_mm": 0.7,
-          "precip_prob": 55
-        },
-        {
           "time_iso": "2026-12-29T21:00",
-          "rain_mm": 0.3,
-          "precip_prob": 58
+          "rain_mm": 0.1,
+          "precip_prob": 66
         },
         {
           "time_iso": "2026-12-29T22:00",
-          "rain_mm": 0.3,
-          "precip_prob": 61
+          "rain_mm": 0.0,
+          "precip_prob": 74
         },
         {
           "time_iso": "2026-12-29T23:00",
-          "rain_mm": 0.3,
-          "precip_prob": 63
+          "rain_mm": 0.0,
+          "precip_prob": 76
         },
         {
           "time_iso": "2026-12-30T00:00",
-          "rain_mm": 0.2,
-          "precip_prob": 62
+          "rain_mm": 0.0,
+          "precip_prob": 69
         },
         {
           "time_iso": "2026-12-30T01:00",
           "rain_mm": 0.1,
-          "precip_prob": 60
+          "precip_prob": 56
         },
         {
           "time_iso": "2026-12-30T02:00",
-          "rain_mm": 0.5,
-          "precip_prob": 57
+          "rain_mm": 0.1,
+          "precip_prob": 45
         },
         {
           "time_iso": "2026-12-30T03:00",
-          "rain_mm": 0.2,
-          "precip_prob": 54
+          "rain_mm": 0.5,
+          "precip_prob": 37
         },
         {
           "time_iso": "2026-12-30T04:00",
-          "rain_mm": 0.0,
-          "precip_prob": 50
+          "rain_mm": 0.4,
+          "precip_prob": 30
         },
         {
           "time_iso": "2026-12-30T05:00",
-          "rain_mm": 0.1,
-          "precip_prob": 47
+          "rain_mm": 0.0,
+          "precip_prob": 25
         },
         {
           "time_iso": "2026-12-30T06:00",
+          "rain_mm": 0.0,
+          "precip_prob": 24
+        },
+        {
+          "time_iso": "2026-12-30T07:00",
+          "rain_mm": 0.0,
+          "precip_prob": 24
+        },
+        {
+          "time_iso": "2026-12-30T08:00",
+          "rain_mm": 0.2,
+          "precip_prob": 25
+        },
+        {
+          "time_iso": "2026-12-30T09:00",
+          "rain_mm": 0.3,
+          "precip_prob": 24
+        },
+        {
+          "time_iso": "2026-12-30T10:00",
+          "rain_mm": 0.2,
+          "precip_prob": 23
+        },
+        {
+          "time_iso": "2026-12-30T11:00",
           "rain_mm": 0.1,
-          "precip_prob": 44
+          "precip_prob": 22
+        },
+        {
+          "time_iso": "2026-12-30T12:00",
+          "rain_mm": 0.0,
+          "precip_prob": 21
+        },
+        {
+          "time_iso": "2026-12-30T13:00",
+          "rain_mm": 0.0,
+          "precip_prob": 20
+        },
+        {
+          "time_iso": "2026-12-30T14:00",
+          "rain_mm": 0.0,
+          "precip_prob": 18
+        },
+        {
+          "time_iso": "2026-12-30T15:00",
+          "rain_mm": 0.0,
+          "precip_prob": 13
+        },
+        {
+          "time_iso": "2026-12-30T16:00",
+          "rain_mm": 0.0,
+          "precip_prob": 7
+        },
+        {
+          "time_iso": "2026-12-30T17:00",
+          "rain_mm": 0.0,
+          "precip_prob": 2
+        },
+        {
+          "time_iso": "2026-12-30T18:00",
+          "rain_mm": 0.0,
+          "precip_prob": 1
+        },
+        {
+          "time_iso": "2026-12-30T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 2
         }
       ]
     },
@@ -1578,23 +1638,23 @@
       "zone": "india",
       "latitude": 19.076,
       "longitude": 72.8777,
-      "observed_at": "2026-12-29T07:00+05:30",
+      "observed_at": "2026-12-29T20:00+05:30",
       "source": "open-meteo",
-      "temp_c": 19.8,
-      "apparent_temp_c": 19.1,
-      "humidity_pct": 58,
-      "wind_kmh": 7.7,
-      "wind_gust_kmh": 19.8,
+      "temp_c": 24.8,
+      "apparent_temp_c": 26.3,
+      "humidity_pct": 70,
+      "wind_kmh": 12.7,
+      "wind_gust_kmh": 26.6,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
       "uv_index": 6.1,
       "weather_code": 0,
-      "us_aqi": 126.0,
-      "eu_aqi": 61.0,
-      "pm2_5": 52.2,
-      "pm10": 53.9,
-      "no2": 17.9,
-      "ozone": 58.0,
+      "us_aqi": 140.0,
+      "eu_aqi": 68.0,
+      "pm2_5": 65.0,
+      "pm10": 67.8,
+      "no2": 37.0,
+      "ozone": 102.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Sensitive Groups",
@@ -1604,75 +1664,10 @@
           "category": "aqi",
           "level": "yellow",
           "title": "Air Quality: Sensitive Groups",
-          "detail": "US AQI 126; reduce prolonged outdoor exertion."
+          "detail": "US AQI 140; reduce prolonged outdoor exertion."
         }
       ],
       "hourly_rain": [
-        {
-          "time_iso": "2026-12-29T07:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T08:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T09:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T10:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T11:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T12:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T13:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T14:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T15:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T16:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T17:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T18:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T19:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2026-12-29T20:00",
           "rain_mm": 0.0,
@@ -1725,6 +1720,71 @@
         },
         {
           "time_iso": "2026-12-30T06:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T07:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T08:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T09:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T10:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T11:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T12:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T13:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T14:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T15:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T16:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T17:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T18:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T19:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -1737,23 +1797,23 @@
       "zone": "india",
       "latitude": 28.6139,
       "longitude": 77.209,
-      "observed_at": "2026-12-29T07:00+05:30",
+      "observed_at": "2026-12-29T20:00+05:30",
       "source": "open-meteo",
-      "temp_c": 10.5,
+      "temp_c": 11.0,
       "apparent_temp_c": 8.7,
-      "humidity_pct": 86,
-      "wind_kmh": 9.7,
-      "wind_gust_kmh": 22.0,
+      "humidity_pct": 70,
+      "wind_kmh": 9.0,
+      "wind_gust_kmh": 18.7,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
-      "uv_index": 3.6,
+      "uv_index": 3.5,
       "weather_code": 0,
-      "us_aqi": 162.0,
-      "eu_aqi": 74.0,
-      "pm2_5": 78.2,
-      "pm10": 80.6,
-      "no2": 16.1,
-      "ozone": 53.0,
+      "us_aqi": 164.0,
+      "eu_aqi": 61.0,
+      "pm2_5": 52.3,
+      "pm10": 53.3,
+      "no2": 28.2,
+      "ozone": 62.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Unhealthy",
@@ -1763,75 +1823,10 @@
           "category": "aqi",
           "level": "orange",
           "title": "Air Quality: Unhealthy",
-          "detail": "US AQI 162; reduce prolonged outdoor exertion."
+          "detail": "US AQI 164; reduce prolonged outdoor exertion."
         }
       ],
       "hourly_rain": [
-        {
-          "time_iso": "2026-12-29T07:00",
-          "rain_mm": 0.0,
-          "precip_prob": 2
-        },
-        {
-          "time_iso": "2026-12-29T08:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T09:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T10:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T11:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T12:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T13:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T14:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T15:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T16:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T17:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T18:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2026-12-29T19:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2026-12-29T20:00",
           "rain_mm": 0.0,
@@ -1884,6 +1879,71 @@
         },
         {
           "time_iso": "2026-12-30T06:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T07:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T08:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T09:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T10:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T11:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T12:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T13:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T14:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T15:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T16:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T17:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T18:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2026-12-30T19:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
