@@ -1,55 +1,23 @@
 {
-  "generated_at": "2027-01-01T20:06:56+05:30",
+  "generated_at": "2027-01-02T04:48:20+05:30",
   "station_count": 12,
-  "alert_count": 7,
+  "alert_count": 3,
   "alerts": [
-    {
-      "station_code": "CLT",
-      "station_name": "Kozhikode",
-      "category": "aqi",
-      "level": "orange",
-      "title": "Air Quality: Unhealthy",
-      "detail": "US AQI 158; reduce prolonged outdoor exertion."
-    },
-    {
-      "station_code": "COK",
-      "station_name": "Kochi",
-      "category": "aqi",
-      "level": "yellow",
-      "title": "Air Quality: Sensitive Groups",
-      "detail": "US AQI 110; reduce prolonged outdoor exertion."
-    },
-    {
-      "station_code": "TRV",
-      "station_name": "Thiruvananthapuram",
-      "category": "aqi",
-      "level": "yellow",
-      "title": "Air Quality: Sensitive Groups",
-      "detail": "US AQI 120; reduce prolonged outdoor exertion."
-    },
-    {
-      "station_code": "ALP",
-      "station_name": "Alappuzha",
-      "category": "aqi",
-      "level": "orange",
-      "title": "Air Quality: Unhealthy",
-      "detail": "US AQI 182; reduce prolonged outdoor exertion."
-    },
     {
       "station_code": "MAA",
       "station_name": "Chennai",
       "category": "aqi",
-      "level": "yellow",
-      "title": "Air Quality: Sensitive Groups",
-      "detail": "US AQI 145; reduce prolonged outdoor exertion."
+      "level": "orange",
+      "title": "Air Quality: Unhealthy",
+      "detail": "US AQI 151; reduce prolonged outdoor exertion."
     },
     {
       "station_code": "BOM",
       "station_name": "Mumbai",
       "category": "aqi",
-      "level": "red",
-      "title": "Air Quality: Very Unhealthy",
-      "detail": "US AQI 242; reduce prolonged outdoor exertion."
+      "level": "orange",
+      "title": "Air Quality: Unhealthy",
+      "detail": "US AQI 170; reduce prolonged outdoor exertion."
     },
     {
       "station_code": "DEL",
@@ -57,7 +25,7 @@
       "category": "aqi",
       "level": "orange",
       "title": "Air Quality: Unhealthy",
-      "detail": "US AQI 166; reduce prolonged outdoor exertion."
+      "detail": "US AQI 173; reduce prolonged outdoor exertion."
     }
   ],
   "stations": [
@@ -68,76 +36,29 @@
       "zone": "kerala",
       "latitude": 11.2588,
       "longitude": 75.7804,
-      "observed_at": "2027-01-01T20:00+05:30",
+      "observed_at": "2027-01-02T04:45+05:30",
       "source": "open-meteo",
-      "temp_c": 27.7,
-      "apparent_temp_c": 32.2,
-      "humidity_pct": 77,
-      "wind_kmh": 8.1,
-      "wind_gust_kmh": 13.3,
+      "temp_c": 22.2,
+      "apparent_temp_c": 26.1,
+      "humidity_pct": 95,
+      "wind_kmh": 4.6,
+      "wind_gust_kmh": 6.1,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
       "uv_index": 7.2,
       "weather_code": 0,
-      "us_aqi": 158.0,
-      "eu_aqi": 81.0,
-      "pm2_5": 22.6,
-      "pm10": 27.4,
-      "no2": 2.9,
-      "ozone": 161.0,
+      "us_aqi": 85.0,
+      "eu_aqi": 44.0,
+      "pm2_5": 21.6,
+      "pm10": 24.7,
+      "no2": 9.7,
+      "ozone": 95.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
-      "aqi_band": "Unhealthy",
-      "aqi_level": "orange",
-      "alerts": [
-        {
-          "category": "aqi",
-          "level": "orange",
-          "title": "Air Quality: Unhealthy",
-          "detail": "US AQI 158; reduce prolonged outdoor exertion."
-        }
-      ],
+      "aqi_band": "Moderate",
+      "aqi_level": "watch",
+      "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2027-01-01T20:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T00:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T01:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T02:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T03:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2027-01-02T04:00",
           "rain_mm": 0.0,
@@ -215,6 +136,46 @@
         },
         {
           "time_iso": "2027-01-02T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T00:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T01:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T02:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T03:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -227,76 +188,29 @@
       "zone": "kerala",
       "latitude": 9.9312,
       "longitude": 76.2673,
-      "observed_at": "2027-01-01T20:00+05:30",
+      "observed_at": "2027-01-02T04:45+05:30",
       "source": "open-meteo",
-      "temp_c": 29.2,
-      "apparent_temp_c": 33.2,
-      "humidity_pct": 67,
-      "wind_kmh": 7.9,
-      "wind_gust_kmh": 19.8,
+      "temp_c": 26.7,
+      "apparent_temp_c": 29.7,
+      "humidity_pct": 72,
+      "wind_kmh": 10.4,
+      "wind_gust_kmh": 19.4,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
       "uv_index": 7.4,
-      "weather_code": 2,
-      "us_aqi": 110.0,
-      "eu_aqi": 50.0,
-      "pm2_5": 29.2,
-      "pm10": 32.5,
-      "no2": 22.6,
-      "ozone": 110.0,
+      "weather_code": 0,
+      "us_aqi": 74.0,
+      "eu_aqi": 47.0,
+      "pm2_5": 27.3,
+      "pm10": 28.1,
+      "no2": 24.0,
+      "ozone": 15.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
-      "aqi_band": "Sensitive Groups",
-      "aqi_level": "yellow",
-      "alerts": [
-        {
-          "category": "aqi",
-          "level": "yellow",
-          "title": "Air Quality: Sensitive Groups",
-          "detail": "US AQI 110; reduce prolonged outdoor exertion."
-        }
-      ],
+      "aqi_band": "Moderate",
+      "aqi_level": "watch",
+      "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2027-01-01T20:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T00:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T01:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T02:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T03:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2027-01-02T04:00",
           "rain_mm": 0.0,
@@ -374,6 +288,46 @@
         },
         {
           "time_iso": "2027-01-02T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T00:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T01:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T02:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T03:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -386,76 +340,29 @@
       "zone": "kerala",
       "latitude": 8.5241,
       "longitude": 76.9366,
-      "observed_at": "2027-01-01T20:00+05:30",
+      "observed_at": "2027-01-02T04:45+05:30",
       "source": "open-meteo",
-      "temp_c": 27.7,
-      "apparent_temp_c": 33.2,
-      "humidity_pct": 79,
-      "wind_kmh": 3.5,
-      "wind_gust_kmh": 7.6,
+      "temp_c": 25.6,
+      "apparent_temp_c": 28.9,
+      "humidity_pct": 77,
+      "wind_kmh": 8.6,
+      "wind_gust_kmh": 15.1,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
-      "uv_index": 7.5,
+      "uv_index": 7.2,
       "weather_code": 3,
-      "us_aqi": 120.0,
-      "eu_aqi": 69.0,
-      "pm2_5": 20.5,
-      "pm10": 27.0,
-      "no2": 4.4,
-      "ozone": 137.0,
+      "us_aqi": 70.0,
+      "eu_aqi": 49.0,
+      "pm2_5": 30.3,
+      "pm10": 35.9,
+      "no2": 5.7,
+      "ozone": 98.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
-      "aqi_band": "Sensitive Groups",
-      "aqi_level": "yellow",
-      "alerts": [
-        {
-          "category": "aqi",
-          "level": "yellow",
-          "title": "Air Quality: Sensitive Groups",
-          "detail": "US AQI 120; reduce prolonged outdoor exertion."
-        }
-      ],
+      "aqi_band": "Moderate",
+      "aqi_level": "watch",
+      "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2027-01-01T20:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T00:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T01:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T02:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T03:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2027-01-02T04:00",
           "rain_mm": 0.0,
@@ -533,6 +440,46 @@
         },
         {
           "time_iso": "2027-01-02T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T00:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T01:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T02:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T03:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -545,69 +492,29 @@
       "zone": "kerala",
       "latitude": 10.5276,
       "longitude": 76.2144,
-      "observed_at": "2027-01-01T20:00+05:30",
+      "observed_at": "2027-01-02T04:45+05:30",
       "source": "open-meteo",
-      "temp_c": 31.1,
-      "apparent_temp_c": 30.4,
-      "humidity_pct": 41,
-      "wind_kmh": 20.4,
-      "wind_gust_kmh": 43.6,
+      "temp_c": 26.6,
+      "apparent_temp_c": 28.0,
+      "humidity_pct": 69,
+      "wind_kmh": 19.1,
+      "wind_gust_kmh": 37.4,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
       "uv_index": 7.3,
-      "weather_code": 1,
-      "us_aqi": 68.0,
-      "eu_aqi": 46.0,
-      "pm2_5": 25.6,
-      "pm10": 27.1,
-      "no2": 11.1,
-      "ozone": 84.0,
+      "weather_code": 0,
+      "us_aqi": 70.0,
+      "eu_aqi": 52.0,
+      "pm2_5": 36.4,
+      "pm10": 39.1,
+      "no2": 6.4,
+      "ozone": 76.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Moderate",
       "aqi_level": "watch",
       "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2027-01-01T20:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T00:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T01:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T02:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T03:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2027-01-02T04:00",
           "rain_mm": 0.0,
@@ -685,6 +592,46 @@
         },
         {
           "time_iso": "2027-01-02T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T00:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T01:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T02:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T03:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -697,69 +644,29 @@
       "zone": "kerala",
       "latitude": 11.8745,
       "longitude": 75.3704,
-      "observed_at": "2027-01-01T20:00+05:30",
+      "observed_at": "2027-01-02T04:45+05:30",
       "source": "open-meteo",
-      "temp_c": 27.6,
-      "apparent_temp_c": 32.5,
-      "humidity_pct": 79,
-      "wind_kmh": 6.8,
-      "wind_gust_kmh": 15.1,
+      "temp_c": 24.6,
+      "apparent_temp_c": 25.9,
+      "humidity_pct": 69,
+      "wind_kmh": 12.1,
+      "wind_gust_kmh": 21.6,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
       "uv_index": 7.2,
       "weather_code": 0,
-      "us_aqi": 96.0,
-      "eu_aqi": 68.0,
-      "pm2_5": 21.9,
-      "pm10": 27.1,
-      "no2": 4.2,
-      "ozone": 136.0,
+      "us_aqi": 68.0,
+      "eu_aqi": 42.0,
+      "pm2_5": 18.9,
+      "pm10": 21.7,
+      "no2": 10.7,
+      "ozone": 64.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Moderate",
       "aqi_level": "watch",
       "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2027-01-01T20:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T00:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T01:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T02:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T03:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2027-01-02T04:00",
           "rain_mm": 0.0,
@@ -837,6 +744,46 @@
         },
         {
           "time_iso": "2027-01-02T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T00:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T01:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T02:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T03:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -849,69 +796,29 @@
       "zone": "kerala",
       "latitude": 11.6103,
       "longitude": 76.0828,
-      "observed_at": "2027-01-01T20:00+05:30",
+      "observed_at": "2027-01-02T04:45+05:30",
       "source": "open-meteo",
-      "temp_c": 21.9,
-      "apparent_temp_c": 23.2,
-      "humidity_pct": 67,
-      "wind_kmh": 3.7,
-      "wind_gust_kmh": 14.0,
+      "temp_c": 17.0,
+      "apparent_temp_c": 18.3,
+      "humidity_pct": 90,
+      "wind_kmh": 4.0,
+      "wind_gust_kmh": 7.2,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
       "uv_index": 7.4,
       "weather_code": 0,
-      "us_aqi": 85.0,
+      "us_aqi": 81.0,
       "eu_aqi": 50.0,
-      "pm2_5": 32.7,
-      "pm10": 33.9,
-      "no2": 29.1,
-      "ozone": 87.0,
+      "pm2_5": 32.0,
+      "pm10": 32.4,
+      "no2": 21.6,
+      "ozone": 23.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Moderate",
       "aqi_level": "watch",
       "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2027-01-01T20:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T00:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T01:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T02:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T03:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2027-01-02T04:00",
           "rain_mm": 0.0,
@@ -989,6 +896,46 @@
         },
         {
           "time_iso": "2027-01-02T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T00:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T01:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T02:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T03:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -1001,76 +948,29 @@
       "zone": "kerala",
       "latitude": 9.4981,
       "longitude": 76.3388,
-      "observed_at": "2027-01-01T20:00+05:30",
+      "observed_at": "2027-01-02T04:45+05:30",
       "source": "open-meteo",
-      "temp_c": 27.4,
-      "apparent_temp_c": 33.3,
-      "humidity_pct": 84,
-      "wind_kmh": 3.0,
-      "wind_gust_kmh": 5.8,
+      "temp_c": 24.7,
+      "apparent_temp_c": 29.8,
+      "humidity_pct": 90,
+      "wind_kmh": 2.7,
+      "wind_gust_kmh": 8.3,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
       "uv_index": 7.5,
-      "weather_code": 2,
-      "us_aqi": 182.0,
-      "eu_aqi": 73.0,
-      "pm2_5": 35.4,
-      "pm10": 39.1,
-      "no2": 22.9,
-      "ozone": 146.0,
+      "weather_code": 0,
+      "us_aqi": 84.0,
+      "eu_aqi": 49.0,
+      "pm2_5": 31.2,
+      "pm10": 35.6,
+      "no2": 17.9,
+      "ozone": 81.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
-      "aqi_band": "Unhealthy",
-      "aqi_level": "orange",
-      "alerts": [
-        {
-          "category": "aqi",
-          "level": "orange",
-          "title": "Air Quality: Unhealthy",
-          "detail": "US AQI 182; reduce prolonged outdoor exertion."
-        }
-      ],
+      "aqi_band": "Moderate",
+      "aqi_level": "watch",
+      "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2027-01-01T20:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T00:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T01:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T02:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T03:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2027-01-02T04:00",
           "rain_mm": 0.0,
@@ -1148,6 +1048,46 @@
         },
         {
           "time_iso": "2027-01-02T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T00:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T01:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T02:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T03:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -1160,69 +1100,29 @@
       "zone": "kerala",
       "latitude": 10.7867,
       "longitude": 76.6548,
-      "observed_at": "2027-01-01T20:00+05:30",
+      "observed_at": "2027-01-02T04:45+05:30",
       "source": "open-meteo",
-      "temp_c": 29.6,
-      "apparent_temp_c": 29.9,
-      "humidity_pct": 45,
-      "wind_kmh": 13.5,
-      "wind_gust_kmh": 28.8,
+      "temp_c": 25.1,
+      "apparent_temp_c": 27.3,
+      "humidity_pct": 80,
+      "wind_kmh": 16.3,
+      "wind_gust_kmh": 32.0,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
       "uv_index": 7.4,
       "weather_code": 0,
-      "us_aqi": 81.0,
-      "eu_aqi": 50.0,
-      "pm2_5": 23.9,
-      "pm10": 25.7,
-      "no2": 9.1,
-      "ozone": 110.0,
+      "us_aqi": 79.0,
+      "eu_aqi": 55.0,
+      "pm2_5": 41.7,
+      "pm10": 44.9,
+      "no2": 7.8,
+      "ozone": 82.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Moderate",
       "aqi_level": "watch",
       "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2027-01-01T20:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T00:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T01:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T02:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T03:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2027-01-02T04:00",
           "rain_mm": 0.0,
@@ -1300,6 +1200,46 @@
         },
         {
           "time_iso": "2027-01-02T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T00:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T01:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T02:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T03:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -1312,69 +1252,29 @@
       "zone": "india",
       "latitude": 12.9716,
       "longitude": 77.5946,
-      "observed_at": "2027-01-01T20:00+05:30",
+      "observed_at": "2027-01-02T04:45+05:30",
       "source": "open-meteo",
-      "temp_c": 23.5,
-      "apparent_temp_c": 23.1,
-      "humidity_pct": 54,
-      "wind_kmh": 10.5,
-      "wind_gust_kmh": 25.2,
+      "temp_c": 17.0,
+      "apparent_temp_c": 15.6,
+      "humidity_pct": 69,
+      "wind_kmh": 12.5,
+      "wind_gust_kmh": 27.7,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
       "uv_index": 7.5,
       "weather_code": 0,
-      "us_aqi": 77.0,
-      "eu_aqi": 51.0,
-      "pm2_5": 33.5,
-      "pm10": 35.4,
-      "no2": 26.4,
-      "ozone": 77.0,
+      "us_aqi": 87.0,
+      "eu_aqi": 49.0,
+      "pm2_5": 30.6,
+      "pm10": 31.8,
+      "no2": 7.7,
+      "ozone": 70.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Moderate",
       "aqi_level": "watch",
       "alerts": [],
       "hourly_rain": [
-        {
-          "time_iso": "2027-01-01T20:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T00:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T01:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T02:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T03:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2027-01-02T04:00",
           "rain_mm": 0.0,
@@ -1452,6 +1352,46 @@
         },
         {
           "time_iso": "2027-01-02T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T00:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T01:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T02:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T03:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -1464,76 +1404,36 @@
       "zone": "india",
       "latitude": 13.0827,
       "longitude": 80.2707,
-      "observed_at": "2027-01-01T20:00+05:30",
+      "observed_at": "2027-01-02T04:45+05:30",
       "source": "open-meteo",
-      "temp_c": 25.3,
-      "apparent_temp_c": 28.2,
-      "humidity_pct": 79,
-      "wind_kmh": 12.0,
-      "wind_gust_kmh": 24.1,
+      "temp_c": 24.9,
+      "apparent_temp_c": 27.6,
+      "humidity_pct": 77,
+      "wind_kmh": 9.6,
+      "wind_gust_kmh": 19.8,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
       "uv_index": 7.2,
-      "weather_code": 2,
-      "us_aqi": 145.0,
-      "eu_aqi": 71.0,
-      "pm2_5": 72.6,
-      "pm10": 82.4,
-      "no2": 6.4,
-      "ozone": 112.0,
+      "weather_code": 3,
+      "us_aqi": 151.0,
+      "eu_aqi": 59.0,
+      "pm2_5": 47.8,
+      "pm10": 56.8,
+      "no2": 3.2,
+      "ozone": 88.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
-      "aqi_band": "Sensitive Groups",
-      "aqi_level": "yellow",
+      "aqi_band": "Unhealthy",
+      "aqi_level": "orange",
       "alerts": [
         {
           "category": "aqi",
-          "level": "yellow",
-          "title": "Air Quality: Sensitive Groups",
-          "detail": "US AQI 145; reduce prolonged outdoor exertion."
+          "level": "orange",
+          "title": "Air Quality: Unhealthy",
+          "detail": "US AQI 151; reduce prolonged outdoor exertion."
         }
       ],
       "hourly_rain": [
-        {
-          "time_iso": "2027-01-01T20:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T00:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T01:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T02:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T03:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2027-01-02T04:00",
           "rain_mm": 0.0,
@@ -1577,27 +1477,27 @@
         {
           "time_iso": "2027-01-02T12:00",
           "rain_mm": 0.0,
-          "precip_prob": 1
+          "precip_prob": 0
         },
         {
           "time_iso": "2027-01-02T13:00",
           "rain_mm": 0.0,
-          "precip_prob": 2
+          "precip_prob": 0
         },
         {
           "time_iso": "2027-01-02T14:00",
           "rain_mm": 0.0,
-          "precip_prob": 2
+          "precip_prob": 0
         },
         {
           "time_iso": "2027-01-02T15:00",
           "rain_mm": 0.0,
-          "precip_prob": 2
+          "precip_prob": 0
         },
         {
           "time_iso": "2027-01-02T16:00",
           "rain_mm": 0.0,
-          "precip_prob": 1
+          "precip_prob": 0
         },
         {
           "time_iso": "2027-01-02T17:00",
@@ -1611,6 +1511,46 @@
         },
         {
           "time_iso": "2027-01-02T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T00:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T01:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T02:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T03:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -1623,76 +1563,36 @@
       "zone": "india",
       "latitude": 19.076,
       "longitude": 72.8777,
-      "observed_at": "2027-01-01T20:00+05:30",
+      "observed_at": "2027-01-02T04:45+05:30",
       "source": "open-meteo",
-      "temp_c": 27.5,
-      "apparent_temp_c": 29.6,
-      "humidity_pct": 60,
-      "wind_kmh": 8.9,
-      "wind_gust_kmh": 25.9,
+      "temp_c": 24.4,
+      "apparent_temp_c": 26.5,
+      "humidity_pct": 66,
+      "wind_kmh": 4.1,
+      "wind_gust_kmh": 8.3,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
-      "uv_index": 5.8,
+      "uv_index": 6.0,
       "weather_code": 0,
-      "us_aqi": 242.0,
-      "eu_aqi": 121.0,
-      "pm2_5": 58.2,
-      "pm10": 59.8,
-      "no2": 45.5,
-      "ozone": 201.0,
+      "us_aqi": 170.0,
+      "eu_aqi": 79.0,
+      "pm2_5": 88.2,
+      "pm10": 89.9,
+      "no2": 27.2,
+      "ozone": 66.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
-      "aqi_band": "Very Unhealthy",
-      "aqi_level": "red",
+      "aqi_band": "Unhealthy",
+      "aqi_level": "orange",
       "alerts": [
         {
           "category": "aqi",
-          "level": "red",
-          "title": "Air Quality: Very Unhealthy",
-          "detail": "US AQI 242; reduce prolonged outdoor exertion."
+          "level": "orange",
+          "title": "Air Quality: Unhealthy",
+          "detail": "US AQI 170; reduce prolonged outdoor exertion."
         }
       ],
       "hourly_rain": [
-        {
-          "time_iso": "2027-01-01T20:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T00:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T01:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T02:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T03:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2027-01-02T04:00",
           "rain_mm": 0.0,
@@ -1770,6 +1670,46 @@
         },
         {
           "time_iso": "2027-01-02T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T00:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T01:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T02:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T03:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
@@ -1782,23 +1722,23 @@
       "zone": "india",
       "latitude": 28.6139,
       "longitude": 77.209,
-      "observed_at": "2027-01-01T20:00+05:30",
+      "observed_at": "2027-01-02T04:45+05:30",
       "source": "open-meteo",
-      "temp_c": 14.0,
-      "apparent_temp_c": 12.4,
-      "humidity_pct": 72,
-      "wind_kmh": 8.9,
-      "wind_gust_kmh": 18.4,
+      "temp_c": 10.2,
+      "apparent_temp_c": 8.0,
+      "humidity_pct": 80,
+      "wind_kmh": 9.6,
+      "wind_gust_kmh": 19.4,
       "rain_now_mm": 0.0,
       "rain_24h_mm": 0.0,
       "uv_index": 2.8,
-      "weather_code": 2,
-      "us_aqi": 166.0,
-      "eu_aqi": 73.0,
-      "pm2_5": 76.6,
-      "pm10": 76.8,
-      "no2": 42.8,
-      "ozone": 69.0,
+      "weather_code": 3,
+      "us_aqi": 173.0,
+      "eu_aqi": 86.0,
+      "pm2_5": 105.7,
+      "pm10": 106.2,
+      "no2": 16.9,
+      "ozone": 54.0,
       "rain_band": "Dry / Trace",
       "rain_level": "none",
       "aqi_band": "Unhealthy",
@@ -1808,50 +1748,10 @@
           "category": "aqi",
           "level": "orange",
           "title": "Air Quality: Unhealthy",
-          "detail": "US AQI 166; reduce prolonged outdoor exertion."
+          "detail": "US AQI 173; reduce prolonged outdoor exertion."
         }
       ],
       "hourly_rain": [
-        {
-          "time_iso": "2027-01-01T20:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T21:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T22:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-01T23:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T00:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T01:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T02:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
-        {
-          "time_iso": "2027-01-02T03:00",
-          "rain_mm": 0.0,
-          "precip_prob": 0
-        },
         {
           "time_iso": "2027-01-02T04:00",
           "rain_mm": 0.0,
@@ -1929,6 +1829,46 @@
         },
         {
           "time_iso": "2027-01-02T19:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T20:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T21:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T22:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-02T23:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T00:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T01:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T02:00",
+          "rain_mm": 0.0,
+          "precip_prob": 0
+        },
+        {
+          "time_iso": "2027-01-03T03:00",
           "rain_mm": 0.0,
           "precip_prob": 0
         }
